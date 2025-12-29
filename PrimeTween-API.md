@@ -796,9 +796,9 @@ Tween.Position(
 
 ## Next Steps
 
-- **[[PrimeTween-Patterns|Common Patterns]]** — Battle-tested recipes from IshoBoy
-- **[[PrimeTween-Anti-Patterns|Anti-Patterns]]** — Common mistakes and how to avoid them
-- **[[PrimeTween-Getting-Started|Getting Started]]** — If you haven't read this yet
+- **[[Common Patterns|PrimeTween-Patterns]]** — Battle-tested recipes from IshoBoy
+- **[[Anti-Patterns|PrimeTween-Anti-Patterns]]** — Common mistakes and how to avoid them
+- **[[Getting Started|PrimeTween-Getting-Started]]** — If you haven't read this yet
 
 ---
 

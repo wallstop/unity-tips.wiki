@@ -394,7 +394,7 @@ Addressables.LoadAssetAsync<GameObject>("Enemy");
 ### Advanced (1 hour)
 
 1. Integrate into your asset cleanup workflow
-2. Combine with [[Better-Build-Info|Better Build Info PRO]] to optimize build size
+2. Combine with [[Better Build Info PRO|Better-Build-Info]] to optimize build size
 3. Create project guidelines for asset management
 4. Train your team on proper usage
 5. Set up regular "asset cleanup days"
@@ -632,7 +632,7 @@ Projects using Asset Usage Finder typically see:
 - Run Find References before deleting any asset
 - Use it during refactoring to track impact
 - Teach your team to use it habitually
-- Combine with [[Better-Build-Info|Better Build Info]] for build optimization
+- Combine with [[Better Build Info|Better-Build-Info]] for build optimization
 - Keep the results window open while working
 - Use keyboard shortcuts for faster workflow
 

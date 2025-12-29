@@ -119,7 +119,7 @@ public class SimpleCharacter : MonoBehaviour
 
 This guide is organized into five comprehensive sections:
 
-### 1. 🟢 [[Animancer-Getting-Started|Getting Started]]
+### 1. 🟢 [[Getting Started|Animancer-Getting-Started]]
 
 **Perfect for:** First-time users and those evaluating Animancer
 
@@ -132,11 +132,11 @@ This guide is organized into five comprehensive sections:
 - When to use Animancer vs alternatives
 
 **⏱️ Time to read:** 10-15 minutes | **📄 Skip to:**
-[[Animancer-Getting-Started#your-first-complete-example|Quick Start Example]]
+[[Quick Start Example|Animancer-Getting-Started#your-first-complete-example]]
 
 ---
 
-### 2. 🔵 [[Animancer-Core-Concepts|Core Concepts]]
+### 2. 🔵 [[Core Concepts|Animancer-Core-Concepts]]
 
 **Perfect for:** Understanding how Animancer works under the hood
 
@@ -154,7 +154,7 @@ This guide is organized into five comprehensive sections:
 
 ---
 
-### 3. 🟣 [[Animancer-Advanced|Advanced Techniques]]
+### 3. 🟣 [[Advanced Techniques|Animancer-Advanced]]
 
 **Perfect for:** Taking your animations to the next level
 
@@ -174,7 +174,7 @@ This guide is organized into five comprehensive sections:
 
 ---
 
-### 4. 🟡 [[Animancer-Best-Practices|Best Practices & Pitfalls]]
+### 4. 🟡 [[Best Practices & Pitfalls|Animancer-Best-Practices]]
 
 **Perfect for:** Avoiding common mistakes and writing production-quality code
 
@@ -189,11 +189,11 @@ This guide is organized into five comprehensive sections:
 - Architecture patterns
 
 **⏱️ Time to read:** 25-30 minutes | **📄 TL;DR available** | **Jump to:**
-[[Animancer-Best-Practices#common-pitfalls|Common Pitfalls]]
+[[Common Pitfalls|Animancer-Best-Practices#common-pitfalls]]
 
 ---
 
-### 5. 🟠 [[Animancer-Code-Examples|Code Examples & Recipes]]
+### 5. 🟠 [[Code Examples & Recipes|Animancer-Code-Examples]]
 
 **Perfect for:** Copy-paste solutions to common scenarios
 
@@ -236,24 +236,24 @@ graph LR
 
 ### For Beginners
 
-1. Start with **[[Animancer-Getting-Started|Getting Started]]** to understand what Animancer is
-2. Read **[[Animancer-Core-Concepts|Core Concepts]]** to learn the fundamentals
-3. Browse **[[Animancer-Code-Examples|Code Examples]]** to see patterns in action
-4. Reference **[[Animancer-Best-Practices|Best Practices]]** as you build
+1. Start with **[[Getting Started|Animancer-Getting-Started]]** to understand what Animancer is
+2. Read **[[Core Concepts|Animancer-Core-Concepts]]** to learn the fundamentals
+3. Browse **[[Code Examples|Animancer-Code-Examples]]** to see patterns in action
+4. Reference **[[Best Practices|Animancer-Best-Practices]]** as you build
 
 ### For Experienced Developers
 
-1. Skim **[[Animancer-Getting-Started|Getting Started]]** for the quick comparison
-2. Jump to **[[Animancer-Code-Examples|Code Examples]]** for implementation patterns
-3. Check **[[Animancer-Best-Practices|Best Practices]]** for optimization tips
-4. Reference **[[Animancer-Advanced|Advanced Techniques]]** as needed
+1. Skim **[[Getting Started|Animancer-Getting-Started]]** for the quick comparison
+2. Jump to **[[Code Examples|Animancer-Code-Examples]]** for implementation patterns
+3. Check **[[Best Practices|Animancer-Best-Practices]]** for optimization tips
+4. Reference **[[Advanced Techniques|Animancer-Advanced]]** as needed
 
 ### For Migrating from Animator Controllers
 
-1. Read **"Why Choose Animancer?"** in **[[Animancer-Getting-Started|Getting Started]]**
-2. Study **[[Animancer-Core-Concepts|Core Concepts]]** to learn the new paradigm
-3. Follow **[[Animancer-Code-Examples|Code Examples]]** to rebuild your features
-4. Apply lessons from **[[Animancer-Best-Practices|Best Practices]]**
+1. Read **"Why Choose Animancer?"** in **[[Getting Started|Animancer-Getting-Started]]**
+2. Study **[[Core Concepts|Animancer-Core-Concepts]]** to learn the new paradigm
+3. Follow **[[Code Examples|Animancer-Code-Examples]]** to rebuild your features
+4. Apply lessons from **[[Best Practices|Animancer-Best-Practices]]**
 
 ---
 
@@ -369,15 +369,15 @@ arm.NormalizedTime = time;
 
 | Use Case                                 | Recommended Approach        | Guide Section                                                                          |
 | ---------------------------------------- | --------------------------- | -------------------------------------------------------------------------------------- |
-| **Directional animations** (same length) | **Preserve NormalizedTime** | **[[Animancer-Code-Examples#directional-animation-switching-seamless|Code Examples]]** ⭐ |
-| Simple character (3-5 animations)        | Direct Play() calls         | [[Animancer-Code-Examples#basic-character-controller|Code Examples]]                      |
-| Complex character (6+ states)            | Animancer FSM               | [[Animancer-Advanced#state-machines|Advanced Techniques]]                      |
-| Smooth movement blending                 | Linear Mixer                | [[Animancer-Advanced#mixers-and-blending|Advanced Techniques]]                 |
-| Attack combos                            | Event chaining              | [[Animancer-Code-Examples#combat-system|Code Examples]]                                   |
-| Upper body actions (wave, aim)           | Animation Layers            | [[Animancer-Advanced#animation-layers|Advanced Techniques]]                    |
-| Multi-sprite character                   | Normalized time sync        | [[Animancer-Code-Examples#multi-sprite-character|Code Examples]]                          |
-| Footsteps/sound effects                  | SharedEvents                | [[Animancer-Code-Examples#footstep-system|Code Examples]]                                 |
-| Object pooling                           | ActionOnDisable             | [[Animancer-Code-Examples#object-pooling-with-animancer|Code Examples]]                   |
+| **Directional animations** (same length) | **Preserve NormalizedTime** | **[[Code Examples|Animancer-Code-Examples#directional-animation-switching-seamless]]** ⭐ |
+| Simple character (3-5 animations)        | Direct Play() calls         | [[Code Examples|Animancer-Code-Examples#basic-character-controller]]                      |
+| Complex character (6+ states)            | Animancer FSM               | [[Advanced Techniques|Animancer-Advanced#state-machines]]                      |
+| Smooth movement blending                 | Linear Mixer                | [[Advanced Techniques|Animancer-Advanced#mixers-and-blending]]                 |
+| Attack combos                            | Event chaining              | [[Code Examples|Animancer-Code-Examples#combat-system]]                                   |
+| Upper body actions (wave, aim)           | Animation Layers            | [[Advanced Techniques|Animancer-Advanced#animation-layers]]                    |
+| Multi-sprite character                   | Normalized time sync        | [[Code Examples|Animancer-Code-Examples#multi-sprite-character]]                          |
+| Footsteps/sound effects                  | SharedEvents                | [[Code Examples|Animancer-Code-Examples#footstep-system]]                                 |
+| Object pooling                           | ActionOnDisable             | [[Code Examples|Animancer-Code-Examples#object-pooling-with-animancer]]                   |
 
 ---
 
@@ -393,7 +393,7 @@ arm.NormalizedTime = time;
 | Loading clips at runtime    | Slow performance                          | Cache references in SerializeField |
 | Forgetting ActionOnDisable  | Pooled objects have stale animations      | Set to Reset for pooled objects    |
 
-See **[[Animancer-Best-Practices|Best Practices]]** for detailed solutions.
+See **[[Best Practices|Animancer-Best-Practices]]** for detailed solutions.
 
 ---
 
@@ -436,18 +436,18 @@ solutions ✅ Project-specific patterns (based on IshoBoy) ✅ Official document
 
 ### I want to...
 
-- **Learn what Animancer is** → [[Animancer-Getting-Started|Getting Started]]
-- **Understand the fundamentals** → [[Animancer-Core-Concepts|Core Concepts]]
-- **Use layers or mixers** → [[Animancer-Advanced|Advanced Techniques]]
-- **Avoid common mistakes** → [[Animancer-Best-Practices|Best Practices]]
-- **Copy working code** → [[Animancer-Code-Examples|Code Examples]]
+- **Learn what Animancer is** → [[Getting Started|Animancer-Getting-Started]]
+- **Understand the fundamentals** → [[Core Concepts|Animancer-Core-Concepts]]
+- **Use layers or mixers** → [[Advanced Techniques|Animancer-Advanced]]
+- **Avoid common mistakes** → [[Best Practices|Animancer-Best-Practices]]
+- **Copy working code** → [[Code Examples|Animancer-Code-Examples]]
 - **Build a character controller** →
-  [[Animancer-Code-Examples#basic-character-controller|Code Examples: Basic Character]]
-- **Implement combat** → [[Animancer-Code-Examples#combat-system|Code Examples: Combat System]]
+  [[Code Examples: Basic Character|Animancer-Code-Examples#basic-character-controller]]
+- **Implement combat** → [[Code Examples: Combat System|Animancer-Code-Examples#combat-system]]
 - **Sync multiple sprites** →
-  [[Animancer-Code-Examples#multi-sprite-character|Code Examples: Multi-Sprite]]
+  [[Code Examples: Multi-Sprite|Animancer-Code-Examples#multi-sprite-character]]
 - **Optimize performance** →
-  [[Animancer-Best-Practices#performance-best-practices|Best Practices: Performance]]
+  [[Best Practices: Performance|Animancer-Best-Practices#performance-best-practices]]
 
 ---
 
@@ -467,19 +467,19 @@ Found an error? Have a suggestion? Please let us know!
 
 ### New to Animancer?
 
-**Start here:** [[Animancer-Getting-Started|Getting Started Guide]]
+**Start here:** [[Getting Started Guide|Animancer-Getting-Started]]
 
 Learn what Animancer is, why it's awesome, and write your first animation code in under 10 minutes.
 
 ### Already familiar with Animancer?
 
-**Jump to:** [[Animancer-Code-Examples|Code Examples]]
+**Jump to:** [[Code Examples|Animancer-Code-Examples]]
 
 Browse 12+ ready-to-use implementation patterns for common game scenarios.
 
 ### Need to optimize or debug?
 
-**Check out:** [[Animancer-Best-Practices|Best Practices]]
+**Check out:** [[Best Practices|Animancer-Best-Practices]]
 
 Avoid common pitfalls and learn performance optimization techniques.
 

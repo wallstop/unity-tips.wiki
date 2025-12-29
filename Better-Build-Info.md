@@ -690,7 +690,7 @@ This is actually helpful—optimize shared assets for maximum impact!
 4. Export a report to XML and review the format
 5. Create project guidelines based on your findings
 6. Train your team on using Better Build Info
-7. Combine with [[Asset-Usage-Finder|Asset Usage Finder]] for deeper analysis
+7. Combine with [[Asset Usage Finder|Asset-Usage-Finder]] for deeper analysis
 
 ---
 

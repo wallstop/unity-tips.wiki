@@ -234,10 +234,10 @@ public class InteractionPrompt : MonoBehaviour
 
 ## Accessibility Features
 
-- Offer remapping ([[Input-System-Advanced#runtime-rebinding|Runtime Rebinding]]).
+- Offer remapping ([[Runtime Rebinding|Input-System-Advanced#runtime-rebinding]]).
 - Provide input assist options (toggle hold vs. tap, auto-sprint).
 - Support co-pilot by enabling multiple devices on the same player.
 
 ---
 
-**Need fixes?** Continue to [[Input-System-Troubleshooting|Troubleshooting]].
+**Need fixes?** Continue to [[Troubleshooting|Input-System-Troubleshooting]].

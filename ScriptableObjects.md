@@ -1,6 +1,6 @@
 # Unity ScriptableObjects Best Practices
 
-> **Looking for Event Systems?** See [[Event-Systems|Event Systems Comparison]] for details.
+> **Looking for Event Systems?** See [[Event Systems Comparison|Event-Systems]] for details.
 
 ## What Problem Does This Solve?
 
@@ -60,7 +60,7 @@ like MonoBehaviours, but for data instead of behavior.
 
 **Primary Use:** ScriptableObjects should primarily be used as **data containers** for shared
 configuration, databases, and runtime collections. While they can also be used for event systems,
-see the [[Event-Systems|Event Systems documentation]] for a comprehensive comparison of
+see the [[Event Systems documentation|Event-Systems]] for a comprehensive comparison of
 different event approaches.
 
 **Simple Analogy**: Think of MonoBehaviours as "actors" (they do things in your scene), and
@@ -137,7 +137,7 @@ event assets.
 > **Note:** While ScriptableObject events are a valid pattern (especially for designer-driven
 > workflows), there are multiple approaches to event systems in Unity, each with different
 > trade-offs. For a comprehensive comparison of ScriptableObject events vs code-driven event buses,
-> see the **[[Event-Systems|Event Systems documentation]]**.
+> see the **[[Event Systems documentation|Event-Systems]]**.
 
 **Quick Example:**
 
@@ -1011,7 +1011,7 @@ public class EventListener : MonoBehaviour
 
 **ScriptableObjects don't work for persistent save data.**[^1]
 
-**See [[Save-Load|Save/Load System]] for a full save/load implementation.**
+**See [[Save/Load System|Save-Load]] for a full save/load implementation.**
 
 ```csharp
 // ❌ WRONG - This doesn't work as expected
@@ -1120,7 +1120,7 @@ public class CharacterData : ScriptableObject
 - ✓ **Item/enemy/ability databases** (static data tables)
 - ✓ **Constants and enums** (game rules, formulas)
 - ✓ **Editor tools** (custom asset types)
-- ⚠️ **Event systems** (see [[Event-Systems|Event Systems Comparison]] for trade-offs)
+- ⚠️ **Event systems** (see [[Event Systems Comparison|Event-Systems]] for trade-offs)
 
 ### Don't Use ScriptableObjects For
 
@@ -1150,7 +1150,7 @@ public class CharacterData : ScriptableObject
 4. **Don't use for persistent save data** (use proper save systems instead)[^1]
 5. **Reset runtime values in OnEnable** if you must store runtime data (Editor only)
 6. **Don't store scene references** in ScriptableObjects[^3]
-7. **For event systems**, see the [[Event-Systems|Event Systems Comparison]] to understand
+7. **For event systems**, see the [[Event Systems Comparison|Event-Systems]] to understand
    trade-offs
 
 ScriptableObjects are incredibly powerful for organizing your game's **immutable configuration

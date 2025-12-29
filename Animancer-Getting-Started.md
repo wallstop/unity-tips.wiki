@@ -141,7 +141,7 @@ state.Weight = 0.75f;                  // Blend at 75% influence
 
 > **💡 Pro Tip:** Have directional animations (walk_left, walk_right, etc.) that are all the same
 > length? You can seamlessly switch between them mid-animation by preserving `NormalizedTime`! See
-> [[Animancer-Code-Examples#directional-animation-switching-seamless|Code Examples - Directional Animation]]
+> [[Code Examples - Directional Animation|Animancer-Code-Examples#directional-animation-switching-seamless]]
 
 ### 🎪 **3. Easy Animation Events**
 
@@ -211,11 +211,11 @@ animancer.Play(landClip, fadeDuration: 0.5f, fadeMode: FadeMode.FromStart);
 
 Now that you understand what Animancer is and why it's awesome, let's dive deeper:
 
-1. **[[Animancer-Core-Concepts|Core Concepts]]** - Understanding states, transitions, and the animation
+1. **[[Core Concepts|Animancer-Core-Concepts]]** - Understanding states, transitions, and the animation
    graph
-2. **[[Animancer-Advanced|Advanced Techniques]]** - Layers, mixers, state machines, and more
-3. **[[Animancer-Best-Practices|Best Practices & Pitfalls]]** - Do's, don'ts, and common mistakes
-4. **[[Animancer-Code-Examples|Code Examples & Recipes]]** - Ready-to-use patterns for common scenarios
+2. **[[Advanced Techniques|Animancer-Advanced]]** - Layers, mixers, state machines, and more
+3. **[[Best Practices & Pitfalls|Animancer-Best-Practices]]** - Do's, don'ts, and common mistakes
+4. **[[Code Examples & Recipes|Animancer-Code-Examples]]** - Ready-to-use patterns for common scenarios
 
 ---
 
@@ -319,7 +319,7 @@ public class SimpleCharacterController : MonoBehaviour
 
 ## Next Steps
 
-Ready to dive deeper? Head to **[[Animancer-Core-Concepts|Core Concepts]]** to learn about animation
+Ready to dive deeper? Head to **[[Core Concepts|Animancer-Core-Concepts]]** to learn about animation
 states, the Animancer graph, and powerful control techniques.
 
 ---

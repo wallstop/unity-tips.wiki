@@ -156,7 +156,7 @@ That's the power of Odin. **Serialize anything. Do anything.**
 
 ### For Unity Developers of All Skill Levels
 
-**🌱 [[Odin-Getting-Started|Getting Started]]** — _10-minute read_
+**🌱 [[Getting Started|Odin-Getting-Started]]** — _10-minute read_
 
 - What problems does Odin solve?
 - Installation and setup
@@ -165,7 +165,7 @@ That's the power of Odin. **Serialize anything. Do anything.**
 - Attribute quick reference
 - Migration from vanilla Unity
 
-**💪 [[Odin-Core-Features|Core Features]]** — _25-minute read_
+**💪 [[Core Features|Odin-Core-Features]]** — _25-minute read_
 
 - Odin Serializer (dictionaries, properties, interfaces, polymorphism)
 - Odin Inspector (buttons, validation, custom drawers, conditional visibility)
@@ -173,7 +173,7 @@ That's the power of Odin. **Serialize anything. Do anything.**
 - Attribute combinations and patterns
 - Performance considerations
 
-**📖 [[Odin-Advanced|Advanced Techniques]]** — _30-minute read_
+**📖 [[Advanced Techniques|Odin-Advanced]]** — _30-minute read_
 
 - Custom attribute processors
 - Editor-only fields and workflows
@@ -182,7 +182,7 @@ That's the power of Odin. **Serialize anything. Do anything.**
 - Integration with external systems
 - Build pipeline considerations
 
-**🎯 [[Odin-Patterns|Common Patterns]]** — _Cookbook_
+**🎯 [[Common Patterns|Odin-Patterns]]** — _Cookbook_
 
 - Dictionary patterns (item databases, state tracking, config management)
 - Button patterns (dev tools, testing utilities, asset generation)
@@ -191,7 +191,7 @@ That's the power of Odin. **Serialize anything. Do anything.**
 - UI/UX patterns (tabs, foldouts, groups)
 - Architecture patterns (data-driven design, designer-friendly systems)
 
-**⚠️ [[Odin-Best-Practices|Best Practices & Pitfalls]]** — _What to do and what NOT to do_
+**⚠️ [[Best Practices & Pitfalls|Odin-Best-Practices]]** — _What to do and what NOT to do_
 
 - Serialization best practices
 - Performance optimization
@@ -508,24 +508,24 @@ graph TD
 
 ### Beginner (20 minutes)
 
-1. Read [[Odin-Getting-Started|Getting Started]] — Learn what Odin solves
+1. Read [[Getting Started|Odin-Getting-Started]] — Learn what Odin solves
 2. Try serializing a dictionary
 3. Add your first `[Button]` method
-4. Browse [[Odin-Patterns|Common Patterns]] for inspiration
+4. Browse [[Common Patterns|Odin-Patterns]] for inspiration
 
 ### Intermediate (1 hour)
 
-1. Read [[Odin-Core-Features|Core Features]] — Master attributes
-2. Study [[Odin-Patterns|Common Patterns]] — Learn proven recipes
-3. Review [[Odin-Best-Practices|Best Practices]] — Avoid pitfalls
+1. Read [[Core Features|Odin-Core-Features]] — Master attributes
+2. Study [[Common Patterns|Odin-Patterns]] — Learn proven recipes
+3. Review [[Best Practices|Odin-Best-Practices]] — Avoid pitfalls
 4. Implement a complete item database with validation
 
 ### Advanced (2+ hours)
 
-1. Deep dive into [[Odin-Advanced|Advanced Techniques]]
+1. Deep dive into [[Advanced Techniques|Odin-Advanced]]
 2. Create custom attribute processors
 3. Build designer-friendly tools with buttons
-4. Read all of [[Odin-Best-Practices|Best Practices]]
+4. Read all of [[Best Practices|Odin-Best-Practices]]
 
 ---
 
@@ -609,7 +609,7 @@ private void DoSomethingElse() { }
 - Use `[Button]` methods that modify scene objects in edit mode without undo support
 - Forget to use `[HideInInspector]` or `[NonSerialized]` for internal fields
 
-[[Odin-Best-Practices|Full checklist →]]
+[[Full checklist →|Odin-Best-Practices]]
 
 ---
 
@@ -660,19 +660,19 @@ Odin typically provides:
 
 ## 🎯 Next Steps
 
-**New to Odin?** → Start with [[Odin-Getting-Started|Getting Started]]
+**New to Odin?** → Start with [[Getting Started|Odin-Getting-Started]]
 
 **Need to serialize dictionaries or complex types?** → Read
-[[Odin-Core-Features#odin-serializer|Core Features: Odin Serializer]]
+[[Core Features: Odin Serializer|Odin-Core-Features#odin-serializer]]
 
 **Want Inspector buttons and validation?** → Read
-[[Odin-Core-Features#odin-inspector|Core Features: Odin Inspector]]
+[[Core Features: Odin Inspector|Odin-Core-Features#odin-inspector]]
 
-**Need specific examples?** → Browse [[Odin-Patterns|Common Patterns]]
+**Need specific examples?** → Browse [[Common Patterns|Odin-Patterns]]
 
-**Want full advanced techniques?** → See [[Odin-Advanced|Advanced Techniques]]
+**Want full advanced techniques?** → See [[Advanced Techniques|Odin-Advanced]]
 
-**Avoiding mistakes?** → Study [[Odin-Best-Practices|Best Practices & Pitfalls]]
+**Avoiding mistakes?** → Study [[Best Practices & Pitfalls|Odin-Best-Practices]]
 
 ---
 

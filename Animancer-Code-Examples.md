@@ -1164,10 +1164,10 @@ references** (don't load at runtime)
 
 ## Next Steps
 
-- **[[Animancer-Getting-Started|Getting Started]]** - Introduction to Animancer
-- **[[Animancer-Core-Concepts|Core Concepts]]** - Understanding the fundamentals
-- **[[Animancer-Advanced|Advanced Techniques]]** - Layers, mixers, state machines
-- **[[Animancer-Best-Practices|Best Practices]]** - Avoid common pitfalls
+- **[[Getting Started|Animancer-Getting-Started]]** - Introduction to Animancer
+- **[[Core Concepts|Animancer-Core-Concepts]]** - Understanding the fundamentals
+- **[[Advanced Techniques|Animancer-Advanced]]** - Layers, mixers, state machines
+- **[[Best Practices|Animancer-Best-Practices]]** - Avoid common pitfalls
 
 ---
 

@@ -698,5 +698,5 @@ IEnumerator ReturnToPoolAfterDelay(DamageText obj, float delay)
 
 - [Unity Manual: Memory Management](https://docs.unity3d.com/Manual/performance-memory-overview.html)
 - [Heap Allocations Viewer Plugin](https://plugins.jetbrains.com/plugin/9223-heap-allocations-viewer)
-- [[Performance-and-Memory|Unity Best Practices: Performance & Memory]]
-- [[Object-Pooling|Unity Best Practices: Object Pooling]]
+- [[Unity Best Practices: Performance & Memory|Performance-and-Memory]]
+- [[Unity Best Practices: Object Pooling|Object-Pooling]]

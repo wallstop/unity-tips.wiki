@@ -3,12 +3,12 @@
 **[[Home]]**
 
 ## Getting Started
-- [[Home|Overview]]
+- [[Overview|Home]]
 - [[Contributing]]
 - [[Changelog]]
 
 ## Best Practices
-- [[Best-Practices|Overview]]
+- [[Overview|Best-Practices]]
 - [[Lifecycle-Methods]]
 - [[Null-Checks]]
 - [[Component-Access]]
@@ -43,7 +43,7 @@
 - [[DxMessaging]]
 
 ## Development Tooling
-- [[Development-Tooling|Overview]]
+- [[Overview|Development-Tooling]]
 - [[CSharpier]]
 - [[EditorConfig]]
 - [[NuGet-for-Unity]]

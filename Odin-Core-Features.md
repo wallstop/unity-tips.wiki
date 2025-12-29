@@ -824,9 +824,9 @@ private void ClearAll() { }
 
 ## Next Steps
 
-- **[[Odin-Advanced|Advanced Techniques]]** — Custom processors, editor workflows
-- **[[Odin-Patterns|Common Patterns]]** — Real-world recipes and examples
-- **[[Odin-Best-Practices|Best Practices]]** — Optimization, pitfalls, team workflows
+- **[[Advanced Techniques|Odin-Advanced]]** — Custom processors, editor workflows
+- **[[Common Patterns|Odin-Patterns]]** — Real-world recipes and examples
+- **[[Best Practices|Odin-Best-Practices]]** — Optimization, pitfalls, team workflows
 
 ---
 

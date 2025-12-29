@@ -918,10 +918,10 @@ Packages/ThirdParty/TheirCompany.TheirGame.Core.asmdef
 
 ## Further Reading
 
-- **[[Assembly-Definitions-Getting-Started|Getting Started]]** — Basics of assembly definitions
-- **[[Assembly-Definitions-Core-Concepts|Core Concepts]]** — Deep dive into `.asmdef` files
-- **[[Assembly-Definitions-Advanced|Advanced Techniques]]** — Complex patterns and integrations
-- **[[Assembly-Definitions-Patterns|Common Patterns]]** — Real-world project structures
+- **[[Getting Started|Assembly-Definitions-Getting-Started]]** — Basics of assembly definitions
+- **[[Core Concepts|Assembly-Definitions-Core-Concepts]]** — Deep dive into `.asmdef` files
+- **[[Advanced Techniques|Assembly-Definitions-Advanced]]** — Complex patterns and integrations
+- **[[Common Patterns|Assembly-Definitions-Patterns]]** — Real-world project structures
 
 ---
 

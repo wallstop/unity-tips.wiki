@@ -456,10 +456,10 @@ feedbacks don't work | Ensure you have URP/HDRP Volume components in scene |
 
 Now that you understand the basics:
 
-1. **[[Feel-Why|Why Feel?]]** — What makes Feel different from other solutions
-2. **[[Feel-Feedback-Catalog|Feedback Catalog]]** — Complete reference of all 150+ feedbacks
-3. **[[Feel-Advanced|Advanced Techniques]]** — Sequences, scripting, custom feedbacks
-4. **[[Feel-Troubleshooting|Troubleshooting]]** — Solutions to common problems
+1. **[[Why Feel?|Feel-Why]]** — What makes Feel different from other solutions
+2. **[[Feedback Catalog|Feel-Feedback-Catalog]]** — Complete reference of all 150+ feedbacks
+3. **[[Advanced Techniques|Feel-Advanced]]** — Sequences, scripting, custom feedbacks
+4. **[[Troubleshooting|Feel-Troubleshooting]]** — Solutions to common problems
 
 ## Quick Reference Card
 

@@ -851,8 +851,8 @@ PlayerSettings.SetScriptingDefineSymbolsForGroup(
 
 ### Next Steps
 
-- **[[Assembly-Definitions-Patterns|Common Patterns]]** — Real-world project structures and recipes
-- **[[Assembly-Definitions-Best-Practices|Best Practices]]** — Avoid pitfalls and optimize workflow
+- **[[Common Patterns|Assembly-Definitions-Patterns]]** — Real-world project structures and recipes
+- **[[Best Practices|Assembly-Definitions-Best-Practices]]** — Avoid pitfalls and optimize workflow
 
 ---
 

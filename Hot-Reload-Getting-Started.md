@@ -77,5 +77,5 @@ Use the window to apply queued patches manually or to trigger a full recompile w
 
 ## Next Steps
 
-Move on to [[Hot-Reload-Why|Why Hot Reload?]] to understand the productivity gains and
+Move on to [[Why Hot Reload?|Hot-Reload-Why]] to understand the productivity gains and
 limitations before rolling it out to the whole team.

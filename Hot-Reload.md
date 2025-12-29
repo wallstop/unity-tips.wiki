@@ -100,7 +100,7 @@ void Update()
 
 ### For Unity Developers of All Skill Levels
 
-**🌱 [[Hot-Reload-Getting-Started|Getting Started]]** — _10-minute read_
+**🌱 [[Getting Started|Hot-Reload-Getting-Started]]** — _10-minute read_
 
 - What is Hot Reload?
 - Installation (3 steps)
@@ -109,7 +109,7 @@ void Update()
 - Opening the Hot Reload window
 - Basic workflow
 
-**🎯 [[Hot-Reload-Why|Why Hot Reload?]]** — _15-minute read_
+**🎯 [[Why Hot Reload?|Hot-Reload-Why]]** — _15-minute read_
 
 - The compile-time problem
 - Time and cost savings ($300/month per developer)
@@ -118,7 +118,7 @@ void Update()
 - Supported vs unsupported changes
 - Alternative solutions (Fast Script Reload comparison)
 
-**🔧 [[Hot-Reload-Usage|How to Use It]]** — _15-minute read_
+**🔧 [[How to Use It|Hot-Reload-Usage]]** — _15-minute read_
 
 - Opening Hot Reload window (Alt+Shift+H)
 - Making hot reload changes
@@ -128,7 +128,7 @@ void Update()
 - Working in Edit Mode vs Play Mode
 - Integration with your workflow
 
-**⚠️ [[Hot-Reload-Troubleshooting|Common Pitfalls & Troubleshooting]]** — _Reference guide_
+**⚠️ [[Common Pitfalls & Troubleshooting|Hot-Reload-Troubleshooting]]** — _Reference guide_
 
 - Changes not applying? Here's why
 - "Auto Refresh" conflicts
@@ -139,7 +139,7 @@ void Update()
 - Network/firewall issues
 - Step-by-step troubleshooting checklist
 
-**💡 [[Hot-Reload-Best-Practices|Best Practices & Examples]]** — _Cookbook_
+**💡 [[Best Practices & Examples|Hot-Reload-Best-Practices]]** — _Cookbook_
 
 - When to use Hot Reload vs full recompile
 - Workflow patterns for maximum productivity
@@ -541,20 +541,20 @@ public class AIController : MonoBehaviour
 
 ### Beginner (15 minutes)
 
-1. Read **[[Hot-Reload-Getting-Started|Getting Started]]** — Install and make your first hot reload
+1. Read **[[Getting Started|Hot-Reload-Getting-Started]]** — Install and make your first hot reload
 2. Try **Example 1** above — Edit a Debug.Log statement while in Play Mode
 3. Open the Hot Reload window (Alt+Shift+H) and explore
 
 ### Intermediate (30 minutes)
 
-1. Read **[[Hot-Reload-Why|Why Hot Reload?]]** — Understand what's possible
-2. Read **[[Hot-Reload-Usage|How to Use It]]** — Master the workflow
+1. Read **[[Why Hot Reload?|Hot-Reload-Why]]** — Understand what's possible
+2. Read **[[How to Use It|Hot-Reload-Usage]]** — Master the workflow
 3. Try **Examples 2-3** above — Practice with your own project
 
 ### Advanced (1 hour)
 
-1. Read **[[Hot-Reload-Troubleshooting|Troubleshooting]]** — Prepare for edge cases
-2. Read **[[Hot-Reload-Best-Practices|Best Practices]]** — Optimize your workflow
+1. Read **[[Troubleshooting|Hot-Reload-Troubleshooting]]** — Prepare for edge cases
+2. Read **[[Best Practices|Hot-Reload-Best-Practices]]** — Optimize your workflow
 3. Experiment with on-device hot reload
 
 ---
@@ -594,15 +594,15 @@ public class AIController : MonoBehaviour
 
 ## 🎯 Next Steps
 
-**New to Hot Reload?** → Start with **[[Hot-Reload-Getting-Started|Getting Started]]**
+**New to Hot Reload?** → Start with **[[Getting Started|Hot-Reload-Getting-Started]]**
 
-**Want to understand the limits?** → Read **[[Hot-Reload-Why|Why Hot Reload?]]**
+**Want to understand the limits?** → Read **[[Why Hot Reload?|Hot-Reload-Why]]**
 
-**Ready to optimize your workflow?** → Check out **[[Hot-Reload-Usage|How to Use It]]**
+**Ready to optimize your workflow?** → Check out **[[How to Use It|Hot-Reload-Usage]]**
 
-**Running into issues?** → See **[[Hot-Reload-Troubleshooting|Troubleshooting]]**
+**Running into issues?** → See **[[Troubleshooting|Hot-Reload-Troubleshooting]]**
 
-**Want proven patterns?** → Browse **[[Hot-Reload-Best-Practices|Best Practices]]**
+**Want proven patterns?** → Browse **[[Best Practices|Hot-Reload-Best-Practices]]**
 
 ---
 

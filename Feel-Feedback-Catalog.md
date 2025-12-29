@@ -945,8 +945,8 @@ MMFeedbacks (SpellCast):
 
 Now that you know what feedbacks exist:
 
-1. **[[Feel-Advanced|Advanced Techniques]]** — Scripting, sequences, custom feedbacks
-2. **[[Feel-Troubleshooting|Troubleshooting]]** — When feedbacks don't work as expected
+1. **[[Advanced Techniques|Feel-Advanced]]** — Scripting, sequences, custom feedbacks
+2. **[[Troubleshooting|Feel-Troubleshooting]]** — When feedbacks don't work as expected
 
 **Pro Tip**: Don't try to memorize all feedbacks — use the Inspector's search bar! Type "shake" to
 find all shake-related feedbacks instantly.

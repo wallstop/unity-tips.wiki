@@ -644,12 +644,12 @@ serializer (adds ~2-5MB to build size).
 
 Now that you understand the basics:
 
-1. **[[Odin-Core-Features|Core Features]]** — Deep dive into Odin Serializer and Inspector
+1. **[[Core Features|Odin-Core-Features]]** — Deep dive into Odin Serializer and Inspector
    attributes
-2. **[[Odin-Patterns|Common Patterns]]** — Real-world recipes for dictionaries, buttons,
+2. **[[Common Patterns|Odin-Patterns]]** — Real-world recipes for dictionaries, buttons,
    validation
-3. **[[Odin-Best-Practices|Best Practices]]** — Avoid pitfalls and optimize performance
-4. **[[Odin-Advanced|Advanced Techniques]]** — Custom processors and advanced workflows
+3. **[[Best Practices|Odin-Best-Practices]]** — Avoid pitfalls and optimize performance
+4. **[[Advanced Techniques|Odin-Advanced]]** — Custom processors and advanced workflows
 
 ---
 

@@ -761,5 +761,5 @@ isolates the issue from your complex project and makes it easier to identify the
 
 That's it! You should now be able to diagnose and fix any Feel issues. Return to:
 
-- **[[Feel-Getting-Started|Getting Started]]** for basics
-- **[[Feel-Advanced|Advanced Techniques]]** for power-user features
+- **[[Getting Started|Feel-Getting-Started]]** for basics
+- **[[Advanced Techniques|Feel-Advanced]]** for power-user features

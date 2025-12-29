@@ -421,7 +421,7 @@ assembly.
 
 - Move the script into the assembly folder
 - Create a separate `.asmdef` for that folder
-- Use an Assembly Definition Reference (see [[Assembly-Definitions-Core-Concepts|Core Concepts]])
+- Use an Assembly Definition Reference (see [[Core Concepts|Assembly-Definitions-Core-Concepts]])
 
 ## Measuring Improvement
 
@@ -460,9 +460,9 @@ Watch for:
 
 Now that you understand the basics:
 
-1. **[[Assembly-Definitions-Core-Concepts|Core Concepts]]** — Deep dive into `.asmdef` files and all their options
-2. **[[Assembly-Definitions-Patterns|Common Patterns]]** — Real-world project structures that scale
-3. **[[Assembly-Definitions-Best-Practices|Best Practices]]** — Avoid common mistakes and optimize your setup
+1. **[[Core Concepts|Assembly-Definitions-Core-Concepts]]** — Deep dive into `.asmdef` files and all their options
+2. **[[Common Patterns|Assembly-Definitions-Patterns]]** — Real-world project structures that scale
+3. **[[Best Practices|Assembly-Definitions-Best-Practices]]** — Avoid common mistakes and optimize your setup
 
 ## Quick Reference
 
@@ -500,4 +500,4 @@ Assets/Scripts/
 **Pro Tip:** Start small! Create one assembly for your most-edited code first. Measure the
 improvement. Then gradually add more assemblies as needed.
 
-**Next:** Learn about all the `.asmdef` file options in [[Assembly-Definitions-Core-Concepts|Core Concepts]] →
+**Next:** Learn about all the `.asmdef` file options in [[Core Concepts|Assembly-Definitions-Core-Concepts]] →

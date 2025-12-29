@@ -367,10 +367,10 @@ void Start()
 
 Now that you understand the basics:
 
-1. **[[PrimeTween-Why|Why PrimeTween?]]** — Performance comparisons with DOTween/LeanTween
-2. **[[PrimeTween-API|API Reference]]** — Complete method documentation with examples
-3. **[[PrimeTween-Patterns|Common Patterns]]** — Real-world recipes from IshoBoy codebase
-4. **[[PrimeTween-Anti-Patterns|Anti-Patterns]]** — What NOT to do and why
+1. **[[Why PrimeTween?|PrimeTween-Why]]** — Performance comparisons with DOTween/LeanTween
+2. **[[API Reference|PrimeTween-API]]** — Complete method documentation with examples
+3. **[[Common Patterns|PrimeTween-Patterns]]** — Real-world recipes from IshoBoy codebase
+4. **[[Anti-Patterns|PrimeTween-Anti-Patterns]]** — What NOT to do and why
 
 ## Quick Reference Card
 

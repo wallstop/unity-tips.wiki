@@ -725,8 +725,8 @@ callback
 
 ## Next Steps
 
-- **[[Animancer-Best-Practices|Best Practices & Pitfalls]]** - Avoid common mistakes
-- **[[Animancer-Code-Examples|Code Examples & Recipes]]** - Ready-to-use implementations
+- **[[Best Practices & Pitfalls|Animancer-Best-Practices]]** - Avoid common mistakes
+- **[[Code Examples & Recipes|Animancer-Code-Examples]]** - Ready-to-use implementations
 
 ---
 

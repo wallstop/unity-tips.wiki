@@ -35,7 +35,7 @@ That's it! PrimeTween is ready to use.
 
 ### For Unity Developers of All Skill Levels
 
-**🌱 [[PrimeTween-Getting-Started|Getting Started]]** — _15-minute read_
+**🌱 [[Getting Started|PrimeTween-Getting-Started]]** — _15-minute read_
 
 - What is PrimeTween?
 - Your first animation
@@ -44,7 +44,7 @@ That's it! PrimeTween is ready to use.
 - Performance best practices
 - Quick reference card
 
-**💪 [[PrimeTween-Why|Why PrimeTween?]]** — _20-minute read_
+**💪 [[Why PrimeTween?|PrimeTween-Why]]** — _20-minute read_
 
 - Performance benchmarks (2.6x faster than DOTween!)
 - Zero allocation proof
@@ -54,7 +54,7 @@ That's it! PrimeTween is ready to use.
 - Mermaid diagrams showing architecture differences
 - FAQ
 
-**📖 [[PrimeTween-API|API Reference]]** — _Reference_
+**📖 [[API Reference|PrimeTween-API]]** — _Reference_
 
 - Complete method documentation
 - Transform animations (Position, Scale, Rotation)
@@ -66,7 +66,7 @@ That's it! PrimeTween is ready to use.
 - Callbacks & delays
 - Advanced techniques (async/await, coroutines)
 
-**🎯 [[PrimeTween-Patterns|Common Patterns]]** — _Cookbook_
+**🎯 [[Common Patterns|PrimeTween-Patterns]]** — _Cookbook_
 
 - Battle-tested recipes from IshoBoy production code
 - UI patterns (button hover, panel fade, staggered reveals)
@@ -76,7 +76,7 @@ That's it! PrimeTween is ready to use.
 - VFX patterns (particle bursts, dissolve effects)
 - Utility patterns (object pooling, conditional chains, event scheduling)
 
-**⚠️ [[PrimeTween-Anti-Patterns|Anti-Patterns & Pitfalls]]** — _What NOT to do_
+**⚠️ [[Anti-Patterns & Pitfalls|PrimeTween-Anti-Patterns]]** — _What NOT to do_
 
 - Memory & performance mistakes
 - Tween management errors
@@ -114,7 +114,7 @@ Official benchmarks (100,000 iterations):
 | **Sequence Start**  | **8.83ms** | 49,963ms  | 45.59ms     |
 | **GC Allocation**   | **0 B**    | 292-877 B | 734-2,846 B |
 
-[[PrimeTween-Why#benchmark-data|View full benchmarks →]]
+[[View full benchmarks →|PrimeTween-Why#benchmark-data]]
 
 ### Inspector-Driven Workflow
 
@@ -226,7 +226,7 @@ void Awake()
 }
 ```
 
-[[PrimeTween-Patterns|See all real-world patterns →]]
+[[See all real-world patterns →|PrimeTween-Patterns]]
 
 ---
 
@@ -234,24 +234,24 @@ void Awake()
 
 ### Beginner (30 minutes)
 
-1. Read [[PrimeTween-Getting-Started|Getting Started]] — Learn the 8 core concepts
+1. Read [[Getting Started|PrimeTween-Getting-Started]] — Learn the 8 core concepts
 2. Try the "Your First Animation" example
-3. Browse [[PrimeTween-Patterns|Common Patterns]] UI section
+3. Browse [[Common Patterns|PrimeTween-Patterns]] UI section
 4. Copy a pattern into your project
 
 ### Intermediate (1 hour)
 
-1. Read [[PrimeTween-Why|Why PrimeTween?]] — Understand performance benefits
-2. Learn [[PrimeTween-API#sequences|Sequences]] from API Reference
-3. Study [[PrimeTween-Patterns#gameplay-patterns|Gameplay Patterns]]
-4. Review [[PrimeTween-Anti-Patterns#tween-management|Anti-Patterns]]
+1. Read [[Why PrimeTween?|PrimeTween-Why]] — Understand performance benefits
+2. Learn [[Sequences|PrimeTween-API#sequences]] from API Reference
+3. Study [[Gameplay Patterns|PrimeTween-Patterns#gameplay-patterns]]
+4. Review [[Anti-Patterns|PrimeTween-Anti-Patterns#tween-management]]
 
 ### Advanced (2+ hours)
 
-1. Deep dive into [[PrimeTween-API#custom-tweens|Custom Tweens]]
+1. Deep dive into [[Custom Tweens|PrimeTween-API#custom-tweens]]
 2. Study IshoBoy's `CarryComponent.cs` and `MainMenu.cs`
-3. Read all of [[PrimeTween-Anti-Patterns|Anti-Patterns]]
-4. Master [[PrimeTween-Patterns#performance-patterns|Performance Patterns]]
+3. Read all of [[Anti-Patterns|PrimeTween-Anti-Patterns]]
+4. Master [[Performance Patterns|PrimeTween-Patterns#performance-patterns]]
 
 ---
 
@@ -310,7 +310,7 @@ tween.isPaused = true;
 - Forget to set tween capacity
 - Create tweens every frame without control
 
-[[PrimeTween-Anti-Patterns#summary-checklist|Full checklist →]]
+[[Full checklist →|PrimeTween-Anti-Patterns#summary-checklist]]
 
 ---
 
@@ -373,16 +373,16 @@ bytes GC from animations
 
 ## 🎯 Next Steps
 
-**New to PrimeTween?** → Start with [[PrimeTween-Getting-Started|Getting Started]]
+**New to PrimeTween?** → Start with [[Getting Started|PrimeTween-Getting-Started]]
 
 **Migrating from DOTween/LeanTween?** → Read
-[[PrimeTween-Why#migration-difficulty|Why PrimeTween?]]
+[[Why PrimeTween?|PrimeTween-Why#migration-difficulty]]
 
-**Need specific examples?** → Browse [[PrimeTween-Patterns|Common Patterns]]
+**Need specific examples?** → Browse [[Common Patterns|PrimeTween-Patterns]]
 
-**Want full API docs?** → See [[PrimeTween-API|API Reference]]
+**Want full API docs?** → See [[API Reference|PrimeTween-API]]
 
-**Avoiding mistakes?** → Study [[PrimeTween-Anti-Patterns|Anti-Patterns]]
+**Avoiding mistakes?** → Study [[Anti-Patterns|PrimeTween-Anti-Patterns]]
 
 ---
 

@@ -82,7 +82,7 @@ public class SimplePlayer : MonoBehaviour
 
 This guide is organized into comprehensive sections to take you from beginner to expert:
 
-### 1. 🟢 [[Input-System-Getting-Started|Getting Started]]
+### 1. 🟢 [[Getting Started|Input-System-Getting-Started]]
 
 **Perfect for:** First-time users and those evaluating the Input System
 
@@ -95,11 +95,11 @@ This guide is organized into comprehensive sections to take you from beginner to
 - When to use the Input System vs alternatives
 
 **⏱️ Time to read:** 15-20 minutes | **📄 Skip to:**
-[[Input-System-Getting-Started#installation|Installation Guide]]
+[[Installation Guide|Input-System-Getting-Started#installation]]
 
 ---
 
-### 2. 🔵 [[Input-System-Core-Concepts|Core Concepts]]
+### 2. 🔵 [[Core Concepts|Input-System-Core-Concepts]]
 
 **Perfect for:** Understanding how the Input System works
 
@@ -117,7 +117,7 @@ This guide is organized into comprehensive sections to take you from beginner to
 
 ---
 
-### 3. 🟣 [[Input-System-Advanced|Advanced Techniques]]
+### 3. 🟣 [[Advanced Techniques|Input-System-Advanced]]
 
 **Perfect for:** Building production-quality input systems
 
@@ -137,7 +137,7 @@ This guide is organized into comprehensive sections to take you from beginner to
 
 ---
 
-### 4. 🟡 [[Input-System-Patterns|Common Patterns]]
+### 4. 🟡 [[Common Patterns|Input-System-Patterns]]
 
 **Perfect for:** Solving specific input challenges
 
@@ -157,7 +157,7 @@ This guide is organized into comprehensive sections to take you from beginner to
 
 ---
 
-### 5. 🔴 [[Input-System-Troubleshooting|Troubleshooting & Best Practices]]
+### 5. 🔴 [[Troubleshooting & Best Practices|Input-System-Troubleshooting]]
 
 **Perfect for:** Fixing common issues and optimizing
 
@@ -174,7 +174,7 @@ This guide is organized into comprehensive sections to take you from beginner to
 - Migration from legacy Input Manager
 
 **⏱️ Time to read:** 20-25 minutes | **📄 Jump to:**
-[[Input-System-Troubleshooting#common-issues|Common Issues]]
+[[Common Issues|Input-System-Troubleshooting#common-issues]]
 
 ---
 
@@ -198,25 +198,25 @@ graph LR
 
 ### For Beginners
 
-1. Start with **[[Input-System-Getting-Started|Getting Started]]** to install and create your first Input
+1. Start with **[[Getting Started|Input-System-Getting-Started]]** to install and create your first Input
    Actions
-2. Read **[[Input-System-Core-Concepts|Core Concepts]]** to understand the architecture
-3. Follow **[[Input-System-Patterns|Common Patterns]]** for your specific use case
-4. Reference **[[Input-System-Troubleshooting|Troubleshooting]]** when you hit issues
+2. Read **[[Core Concepts|Input-System-Core-Concepts]]** to understand the architecture
+3. Follow **[[Common Patterns|Input-System-Patterns]]** for your specific use case
+4. Reference **[[Troubleshooting|Input-System-Troubleshooting]]** when you hit issues
 
 ### For Experienced Developers
 
-1. Skim **[[Input-System-Getting-Started|Getting Started]]** for setup overview
-2. Jump to **[[Input-System-Patterns|Common Patterns]]** for implementation examples
-3. Explore **[[Input-System-Advanced|Advanced Techniques]]** for complex features
-4. Check **[[Input-System-Troubleshooting|Troubleshooting]]** for optimization tips
+1. Skim **[[Getting Started|Input-System-Getting-Started]]** for setup overview
+2. Jump to **[[Common Patterns|Input-System-Patterns]]** for implementation examples
+3. Explore **[[Advanced Techniques|Input-System-Advanced]]** for complex features
+4. Check **[[Troubleshooting|Input-System-Troubleshooting]]** for optimization tips
 
 ### For Migrating from Input Manager
 
-1. Read **"Why Migrate?"** in **[[Input-System-Getting-Started|Getting Started]]**
-2. Follow **[[Input-System-Troubleshooting#migration-guide|Migration Guide]]** in Troubleshooting
-3. Study **[[Input-System-Core-Concepts|Core Concepts]]** to learn the new paradigm
-4. Rebuild features using **[[Input-System-Patterns|Common Patterns]]**
+1. Read **"Why Migrate?"** in **[[Getting Started|Input-System-Getting-Started]]**
+2. Follow **[[Migration Guide|Input-System-Troubleshooting#migration-guide]]** in Troubleshooting
+3. Study **[[Core Concepts|Input-System-Core-Concepts]]** to learn the new paradigm
+4. Rebuild features using **[[Common Patterns|Input-System-Patterns]]**
 
 ---
 
@@ -392,16 +392,16 @@ public class PlayerController : MonoBehaviour
 
 | Use Case                        | Recommended Approach                          | Guide Section                                                        |
 | ------------------------------- | --------------------------------------------- | -------------------------------------------------------------------- |
-| **2D/3D character movement**    | Composite Binding (WASD/Arrow Keys → Vector2) | [[Input-System-Patterns#character-movement|Common Patterns]]        |
-| **Jump/shoot/interact buttons** | Button action with `.performed` event         | [[Input-System-Core-Concepts#action-types|Core Concepts]]                  |
-| **Camera/aim controls**         | Value action (Vector2) with Delta processor   | [[Input-System-Patterns#camera-controls|Common Patterns]]           |
-| **Menu navigation**             | UI Action Map with Submit/Cancel actions      | [[Input-System-Patterns#menu-navigation|Common Patterns]]           |
-| **Gamepad support**             | Control Schemes with automatic switching      | [[Input-System-Core-Concepts#control-schemes|Core Concepts]]               |
-| **Runtime control rebinding**   | Rebinding Operations API                      | [[Input-System-Advanced#runtime-rebinding|Advanced Techniques]] |
-| **Local multiplayer**           | Multiple PlayerInput components               | [[Input-System-Advanced#multiplayer|Advanced Techniques]]       |
-| **Mobile touch controls**       | Touch Action + On-Screen Controls             | [[Input-System-Advanced#mobile-input|Advanced Techniques]]      |
-| **Charging attacks**            | Hold Interaction with duration                | [[Input-System-Patterns#charging-attacks|Common Patterns]]          |
-| **Context-sensitive actions**   | Action Map switching                          | [[Input-System-Patterns#context-actions|Common Patterns]]           |
+| **2D/3D character movement**    | Composite Binding (WASD/Arrow Keys → Vector2) | [[Common Patterns|Input-System-Patterns#character-movement]]        |
+| **Jump/shoot/interact buttons** | Button action with `.performed` event         | [[Core Concepts|Input-System-Core-Concepts#action-types]]                  |
+| **Camera/aim controls**         | Value action (Vector2) with Delta processor   | [[Common Patterns|Input-System-Patterns#camera-controls]]           |
+| **Menu navigation**             | UI Action Map with Submit/Cancel actions      | [[Common Patterns|Input-System-Patterns#menu-navigation]]           |
+| **Gamepad support**             | Control Schemes with automatic switching      | [[Core Concepts|Input-System-Core-Concepts#control-schemes]]               |
+| **Runtime control rebinding**   | Rebinding Operations API                      | [[Advanced Techniques|Input-System-Advanced#runtime-rebinding]] |
+| **Local multiplayer**           | Multiple PlayerInput components               | [[Advanced Techniques|Input-System-Advanced#multiplayer]]       |
+| **Mobile touch controls**       | Touch Action + On-Screen Controls             | [[Advanced Techniques|Input-System-Advanced#mobile-input]]      |
+| **Charging attacks**            | Hold Interaction with duration                | [[Common Patterns|Input-System-Patterns#charging-attacks]]          |
+| **Context-sensitive actions**   | Action Map switching                          | [[Common Patterns|Input-System-Patterns#context-actions]]           |
 
 ---
 
@@ -417,7 +417,7 @@ public class PlayerController : MonoBehaviour
 | Polling triggered in Update() | Performance waste                     | Use events (.performed) instead                |
 | Not testing on all platforms  | Controls don't work on mobile/console | Test with actual devices early                 |
 
-See **[[Input-System-Troubleshooting|Troubleshooting]]** for detailed solutions.
+See **[[Troubleshooting|Input-System-Troubleshooting]]** for detailed solutions.
 
 ---
 
@@ -464,17 +464,17 @@ Input integration examples ✅ Official documentation references
 
 ### I want to...
 
-- **Learn what the Input System is** → [[Input-System-Getting-Started|Getting Started]]
-- **Install and set it up** → [[Input-System-Getting-Started#installation|Installation Guide]]
-- **Understand how it works** → [[Input-System-Core-Concepts|Core Concepts]]
+- **Learn what the Input System is** → [[Getting Started|Input-System-Getting-Started]]
+- **Install and set it up** → [[Installation Guide|Input-System-Getting-Started#installation]]
+- **Understand how it works** → [[Core Concepts|Input-System-Core-Concepts]]
 - **Make a character move** →
-  [[Input-System-Patterns#character-movement|Common Patterns: Movement]]
-- **Support gamepads** → [[Input-System-Core-Concepts#control-schemes|Core Concepts: Control Schemes]]
-- **Add runtime rebinding** → [[Input-System-Advanced#runtime-rebinding|Advanced: Rebinding]]
-- **Fix an issue** → [[Input-System-Troubleshooting|Troubleshooting]]
-- **Migrate from old Input Manager** → [[Input-System-Troubleshooting#migration-guide|Migration Guide]]
-- **Implement local multiplayer** → [[Input-System-Advanced#multiplayer|Advanced: Multiplayer]]
-- **Optimize performance** → [[Input-System-Troubleshooting#performance|Troubleshooting: Performance]]
+  [[Common Patterns: Movement|Input-System-Patterns#character-movement]]
+- **Support gamepads** → [[Core Concepts: Control Schemes|Input-System-Core-Concepts#control-schemes]]
+- **Add runtime rebinding** → [[Advanced: Rebinding|Input-System-Advanced#runtime-rebinding]]
+- **Fix an issue** → [[Troubleshooting|Input-System-Troubleshooting]]
+- **Migrate from old Input Manager** → [[Migration Guide|Input-System-Troubleshooting#migration-guide]]
+- **Implement local multiplayer** → [[Advanced: Multiplayer|Input-System-Advanced#multiplayer]]
+- **Optimize performance** → [[Troubleshooting: Performance|Input-System-Troubleshooting#performance]]
 
 ---
 
@@ -503,26 +503,26 @@ See `IshoBoy/Assets/Scripts/Gameplay/Input/KInputService.cs` for production impl
 
 ### New to the Input System?
 
-**Start here:** [[Input-System-Getting-Started|Getting Started Guide]]
+**Start here:** [[Getting Started Guide|Input-System-Getting-Started]]
 
 Install the package, create your first Input Actions, and build an interactive character in under 15
 minutes.
 
 ### Already familiar with basics?
 
-**Jump to:** [[Input-System-Patterns|Common Patterns]]
+**Jump to:** [[Common Patterns|Input-System-Patterns]]
 
 Browse 10+ ready-to-use implementation patterns for movement, shooting, menus, and more.
 
 ### Need advanced features?
 
-**Check out:** [[Input-System-Advanced|Advanced Techniques]]
+**Check out:** [[Advanced Techniques|Input-System-Advanced]]
 
 Runtime rebinding, multiplayer, custom processors, Steam Input, and more.
 
 ### Troubleshooting an issue?
 
-**Go to:** [[Input-System-Troubleshooting|Troubleshooting Guide]]
+**Go to:** [[Troubleshooting Guide|Input-System-Troubleshooting]]
 
 Solutions to common problems, performance tips, and migration help.
 

@@ -716,8 +716,8 @@ public class GenericExample : SerializedMonoBehaviour
 
 ## Next Steps
 
-- **[[Odin-Patterns|Common Patterns]]** — Real-world recipes and cookbook
-- **[[Odin-Best-Practices|Best Practices]]** — Optimization, team workflows, pitfalls
+- **[[Common Patterns|Odin-Patterns]]** — Real-world recipes and cookbook
+- **[[Best Practices|Odin-Best-Practices]]** — Optimization, team workflows, pitfalls
 
 ---
 

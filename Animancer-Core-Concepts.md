@@ -671,10 +671,10 @@ makes timing clip-independent ✅ **Transitions** blend smoothly with configurab
 
 Now that you understand the fundamentals, you're ready for:
 
-- **[[Animancer-Advanced|Advanced Techniques]]** - Layers, mixers, state machines,
+- **[[Advanced Techniques|Animancer-Advanced]]** - Layers, mixers, state machines,
   transitions
-- **[[Animancer-Best-Practices|Best Practices & Pitfalls]]** - Common mistakes and how to avoid them
-- **[[Animancer-Code-Examples|Code Examples & Recipes]]** - Ready-to-use patterns for every scenario
+- **[[Best Practices & Pitfalls|Animancer-Best-Practices]]** - Common mistakes and how to avoid them
+- **[[Code Examples & Recipes|Animancer-Code-Examples]]** - Ready-to-use patterns for every scenario
 
 ---
 

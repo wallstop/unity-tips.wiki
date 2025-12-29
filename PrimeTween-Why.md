@@ -377,8 +377,8 @@ Windows, Mac, Linux, iOS, Android, WebGL).
   data
 - [Unity Asset Store](https://assetstore.unity.com/packages/tools/animation/primetween-high-performance-animations-and-sequences-252960)
   — Free download
-- [[PrimeTween-API|API Reference]] — Complete method documentation
-- [[PrimeTween-Patterns|Common Patterns]] — Battle-tested recipes from IshoBoy
+- [[API Reference|PrimeTween-API]] — Complete method documentation
+- [[Common Patterns|PrimeTween-Patterns]] — Battle-tested recipes from IshoBoy
 
 ---
 

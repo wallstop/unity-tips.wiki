@@ -76,8 +76,8 @@ Change `_spawnInterval` or the behaviour inside `Spawn()` during Play Mode to tu
 
 ## Next Steps
 
-1. Read [[Hot-Reload-Getting-Started|Getting Started]] if you skipped the setup.
-2. Share [[Hot-Reload-Usage|How to Use It]] with the rest of your team.
+1. Read [[Getting Started|Hot-Reload-Getting-Started]] if you skipped the setup.
+2. Share [[How to Use It|Hot-Reload-Usage]] with the rest of your team.
 3. Log recurring issues in your project wiki so the whole team benefits.
 
 ---

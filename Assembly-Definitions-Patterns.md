@@ -803,7 +803,7 @@ Packages/com.mycompany.gamecore/
 
 ### Next Steps
 
-- **[[Assembly-Definitions-Best-Practices|Best Practices & Pitfalls]]** — Avoid common mistakes and optimize
+- **[[Best Practices & Pitfalls|Assembly-Definitions-Best-Practices]]** — Avoid common mistakes and optimize
   workflow
 
 ---

@@ -793,9 +793,9 @@ returning to pool ✅ No tweens started every frame without control
 
 ## Next Steps
 
-- **[[PrimeTween-Patterns|Common Patterns]]** — See the RIGHT way to do things
-- **[[PrimeTween-API|API Reference]]** — Complete method documentation
-- **[[PrimeTween-Getting-Started|Getting Started]]** — Refresh the basics
+- **[[Common Patterns|PrimeTween-Patterns]]** — See the RIGHT way to do things
+- **[[API Reference|PrimeTween-API]]** — Complete method documentation
+- **[[Getting Started|PrimeTween-Getting-Started]]** — Refresh the basics
 
 ---
 

@@ -709,9 +709,9 @@ low** (1-2 is usually enough) ✅ **Use named methods** for event callbacks (eas
 
 ## Next Steps
 
-- **[[Animancer-Code-Examples|Code Examples & Recipes]]** - Ready-to-use implementations
-- **[[Animancer-Getting-Started|Getting Started]]** - Back to basics
-- **[[Animancer-Core-Concepts|Core Concepts]]** - Deep dive into fundamentals
+- **[[Code Examples & Recipes|Animancer-Code-Examples]]** - Ready-to-use implementations
+- **[[Getting Started|Animancer-Getting-Started]]** - Back to basics
+- **[[Core Concepts|Animancer-Core-Concepts]]** - Deep dive into fundamentals
 
 ---
 

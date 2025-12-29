@@ -25,15 +25,15 @@ your workflow so you can focus on building games.
 | -------------------------------------------------------- | ---------------------------------------- | --------------------------------------- | ----------------- |
 | [[CSharpier|CSharpier]]                           | "Move that brace!" in every PR           | Auto-format on save, 100% consistent    | 5-10 min/day      |
 | [[EditorConfig|EditorConfig]]                     | Inconsistent naming breaks searchability | IDE warnings for style violations       | 3-5 min/day       |
-| [[NuGet-for-Unity|NuGet For Unity]]               | Can't use .NET ecosystem in Unity        | Install any NuGet package via UPM       | Hours per feature |
-| [[Heap-Allocation-Viewer|Heap Allocation Viewer]] | GC spikes cause frame drops              | See allocations highlighted as you type | 1-2 hrs profiling |
+| [[NuGet For Unity|NuGet-for-Unity]]               | Can't use .NET ecosystem in Unity        | Install any NuGet package via UPM       | Hours per feature |
+| [[Heap Allocation Viewer|Heap-Allocation-Viewer]] | GC spikes cause frame drops              | See allocations highlighted as you type | 1-2 hrs profiling |
 
 ## Quick Start (15 minutes)
 
 **For Solo/Learning:**
 
 1. [[CSharpier|CSharpier]] – 5 min setup, format on save forever
-2. [[Heap-Allocation-Viewer|Heap Allocation Viewer]] – 5 min install, catch GC issues early
+2. [[Heap Allocation Viewer|Heap-Allocation-Viewer]] – 5 min install, catch GC issues early
 
 **For Teams:**
 
@@ -43,14 +43,14 @@ your workflow so you can focus on building games.
 
 **For Production:**
 
-- Add [[NuGet-for-Unity|NuGet For Unity]] when you need .NET libraries
-- Use [[Heap-Allocation-Viewer|Heap Allocation Viewer]] during optimization passes
+- Add [[NuGet For Unity|NuGet-for-Unity]] when you need .NET libraries
+- Use [[Heap Allocation Viewer|Heap-Allocation-Viewer]] during optimization passes
 
 ---
 
 ## Detailed Guides
 
-1. [[CSharpier|CSharpier | Automatic Formatting]]
-2. [[EditorConfig|EditorConfig | Naming & Style Rules]]
-3. [[NuGet-for-Unity|NuGet For Unity | .NET Packages]]
-4. [[Heap-Allocation-Viewer|Heap Allocation Viewer | Catch GC Hotspots]]
+1. [[CSharpier: Automatic Formatting|CSharpier]]
+2. [[EditorConfig: Naming & Style Rules|EditorConfig]]
+3. [[NuGet For Unity: .NET Packages|NuGet-for-Unity]]
+4. [[Heap Allocation Viewer: Catch GC Hotspots|Heap-Allocation-Viewer]]

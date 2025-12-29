@@ -169,4 +169,4 @@ Combine buffering with state machines to execute stored actions when the charact
 
 ---
 
-**Next:** Jump to [[Input-System-Patterns|Common Patterns]] for ready-to-use gameplay recipes.
+**Next:** Jump to [[Common Patterns|Input-System-Patterns]] for ready-to-use gameplay recipes.

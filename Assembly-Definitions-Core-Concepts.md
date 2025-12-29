@@ -675,7 +675,7 @@ namespace MyGame.Tests
 
 > **Tip:** Always use a `TestBase` class that tracks instantiated objects and cleans them up in
 > `[TearDown]`. This prevents leaks when assertions fail and eliminates try/finally boilerplate. See
-> [[Testing-and-CI|Automated Testing]] for the full `TestBase`
+> [[Automated Testing|Testing-and-CI]] for the full `TestBase`
 > implementation.
 
 ## Assembly Reload Optimization
@@ -915,9 +915,9 @@ Assets/
 
 ### Next Steps
 
-- **[[Assembly-Definitions-Advanced|Advanced Techniques]]** — Version defines, complex hierarchies, CI/CD
-- **[[Assembly-Definitions-Patterns|Common Patterns]]** — Proven project structures for different use cases
-- **[[Assembly-Definitions-Best-Practices|Best Practices]]** — Avoid pitfalls and optimize your workflow
+- **[[Advanced Techniques|Assembly-Definitions-Advanced]]** — Version defines, complex hierarchies, CI/CD
+- **[[Common Patterns|Assembly-Definitions-Patterns]]** — Proven project structures for different use cases
+- **[[Best Practices|Assembly-Definitions-Best-Practices]]** — Avoid pitfalls and optimize your workflow
 
 ---
 

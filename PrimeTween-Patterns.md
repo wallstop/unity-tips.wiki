@@ -991,9 +991,9 @@ public class TweenPreset : ScriptableObject
 
 ## Next Steps
 
-- **[[PrimeTween-Anti-Patterns|Anti-Patterns]]** — Learn what NOT to do
-- **[[PrimeTween-API|API Reference]]** — Complete method documentation
-- **[[PrimeTween-Getting-Started|Getting Started]]** — Refresh the basics
+- **[[Anti-Patterns|PrimeTween-Anti-Patterns]]** — Learn what NOT to do
+- **[[API Reference|PrimeTween-API]]** — Complete method documentation
+- **[[Getting Started|PrimeTween-Getting-Started]]** — Refresh the basics
 
 ---
 

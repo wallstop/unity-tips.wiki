@@ -47,8 +47,8 @@ leaks are easy to create.
 - **Optimizes performance** from day one with pooling, caching, and allocation tracking
 - **Scales with your team** through automation, standards, and architecture patterns
 
-Start with [[Best-Practices|Best Practices]] to avoid 80% of Unity bugs, then add
-[[Development-Tooling|Development Tooling]] to automate your workflow.
+Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then add
+[[Development Tooling|Development-Tooling]] to automate your workflow.
 
 ---
 
@@ -56,8 +56,8 @@ Start with [[Best-Practices|Best Practices]] to avoid 80% of Unity bugs, then ad
 
 ### **New to Unity?** → Start Here (15 min)
 
-1. [[Best-Practices|Best Practices]] – Prevent 80% of bugs (lifecycle, null checks)
-2. [[Development-Tooling|Development Tooling]] – Auto-format code, catch allocations
+1. [[Best Practices|Best-Practices]] – Prevent 80% of bugs (lifecycle, null checks)
+2. [[Development Tooling|Development-Tooling]] – Auto-format code, catch allocations
 
 ### **2D Game?** → Add Polish (30 min)
 
@@ -68,14 +68,14 @@ Start with [[Best-Practices|Best Practices]] to avoid 80% of Unity bugs, then ad
 ### **Performance Issues?** → Optimize (1 hour)
 
 1. [[Graphy|Graphy]] – Real-time FPS/memory graphs (FREE)
-2. [[Heap-Allocation-Viewer|Heap Allocation Viewer]] – Catch GC spikes in IDE
-3. [[Object-Pooling|Object Pooling]] – Eliminate spawn stutters
+2. [[Heap Allocation Viewer|Heap-Allocation-Viewer]] – Catch GC spikes in IDE
+3. [[Object Pooling|Object-Pooling]] – Eliminate spawn stutters
 
 ### **Large Team/Project?** → Scale Up (2 hours)
 
-1. [[Assembly-Definitions|Assembly Definitions]] – Cut compile time by 10-100x
-2. [[Development-Tooling|CSharpier + EditorConfig]] – Enforce formatting automatically
-3. [[Odin-Inspector|Odin Inspector]] – Serialize dictionaries, powerful editors
+1. [[Assembly Definitions|Assembly-Definitions]] – Cut compile time by 10-100x
+2. [[CSharpier + EditorConfig|Development-Tooling]] – Enforce formatting automatically
+3. [[Odin Inspector|Odin-Inspector]] – Serialize dictionaries, powerful editors
 
 ---
 
@@ -85,19 +85,19 @@ Start with [[Best-Practices|Best Practices]] to avoid 80% of Unity bugs, then ad
 
 | Tool                                                                  | Problem It Solves                             | Cost |
 | --------------------------------------------------------------------- | --------------------------------------------- | ---- |
-| [[Best-Practices|Best Practices]]                     | Avoid Unity's hidden bugs & pitfalls          | FREE |
+| [[Best Practices|Best-Practices]]                     | Avoid Unity's hidden bugs & pitfalls          | FREE |
 | [[CSharpier|CSharpier]]                           | Stop debating code style, auto-format on save | FREE |
 | [[EditorConfig|EditorConfig]]                     | Enforce naming conventions across team        | FREE |
-| [[Heap-Allocation-Viewer|Heap Allocation Viewer]] | Catch GC allocations before they ship         | FREE |
+| [[Heap Allocation Viewer|Heap-Allocation-Viewer]] | Catch GC allocations before they ship         | FREE |
 
 ### **Workflow & Speed**
 
 | Tool                                                          | Problem It Solves                               | Cost   |
 | ------------------------------------------------------------- | ----------------------------------------------- | ------ |
-| [[Hot-Reload|Hot Reload]]                     | Stop waiting for recompiles (2-3 hrs/day saved) | $10/mo |
-| [[Assembly-Definitions|Assembly Definitions]] | Cut compile time by 10-100x                     | FREE   |
-| [[NuGet-for-Unity|NuGet For Unity]]       | Use .NET packages in Unity projects             | FREE   |
-| [[Unity-Helpers|Unity Helpers]]               | Eliminate boilerplate (auto-wiring, pooling)    | FREE   |
+| [[Hot Reload|Hot-Reload]]                     | Stop waiting for recompiles (2-3 hrs/day saved) | $10/mo |
+| [[Assembly Definitions|Assembly-Definitions]] | Cut compile time by 10-100x                     | FREE   |
+| [[NuGet For Unity|NuGet-for-Unity]]       | Use .NET packages in Unity projects             | FREE   |
+| [[Unity Helpers|Unity-Helpers]]               | Eliminate boilerplate (auto-wiring, pooling)    | FREE   |
 
 ### **Animation & Polish**
 
@@ -112,17 +112,17 @@ Start with [[Best-Practices|Best Practices]] to avoid 80% of Unity bugs, then ad
 | Tool                                                        | Problem It Solves                         | Cost |
 | ----------------------------------------------------------- | ----------------------------------------- | ---- |
 | [[Graphy|Graphy]]                           | Monitor FPS/memory/audio in real-time     | FREE |
-| [[Better-Build-Info|Better Build Info PRO]] | Find what's bloating your build size      | ~$30 |
-| [[Asset-Usage-Finder|Asset Usage Finder]]   | See where assets are used before deleting | ~$20 |
+| [[Better Build Info PRO|Better-Build-Info]] | Find what's bloating your build size      | ~$30 |
+| [[Asset Usage Finder|Asset-Usage-Finder]]   | See where assets are used before deleting | ~$20 |
 
 ### **Architecture & Scale**
 
 | Tool                                                                  | Problem It Solves                                            | Cost |
 | --------------------------------------------------------------------- | ------------------------------------------------------------ | ---- |
-| [[Event-Systems|Event Systems Comparison]] | ScriptableObject events vs DxMessaging (DxMessaging wins)    | FREE |
+| [[Event Systems Comparison|Event-Systems]] | ScriptableObject events vs DxMessaging (DxMessaging wins)    | FREE |
 | [[DxMessaging|DxMessaging]]                           | Type-safe messaging without memory leaks (superior approach) | FREE |
-| [[Odin-Inspector|Odin Inspector]]                               | Serialize dictionaries, custom editors                       | ~$55 |
-| [[Input-System|Input System]]                         | Modern input with rebinding support                          | FREE |
+| [[Odin Inspector|Odin-Inspector]]                               | Serialize dictionaries, custom editors                       | ~$55 |
+| [[Input System|Input-System]]                         | Modern input with rebinding support                          | FREE |
 
 ## 🎯 Recommended Tool Stacks
 
@@ -142,9 +142,9 @@ Choose based on your target platform and team size:
 
 Start here regardless of experience level:
 
-1. [[Lifecycle-Methods|Lifecycle Methods]] – When code runs (15 min)
-2. [[Null-Checks|Null Checks]] – Unity's "fake null" (10 min)
-3. [[Component-Access|Component Access]] – Cache, don't call repeatedly
+1. [[Lifecycle Methods|Lifecycle-Methods]] – When code runs (15 min)
+2. [[Null Checks|Null-Checks]] – Unity's "fake null" (10 min)
+3. [[Component Access|Component-Access]] – Cache, don't call repeatedly
    (15 min)
 4. [[CSharpier|CSharpier]] – Auto-format on save (10 min)
 5. **Practice:** Build a character controller
@@ -156,19 +156,19 @@ Add essential Unity patterns:
 - [[Coroutines|Coroutines]] – Time-based operations (20 min)
 - [[Physics|Physics]] – FixedUpdate and forces (18 min)
 - [[Serialization|Serialization]] – Inspector fields (12 min)
-- [[Heap-Allocation-Viewer|Heap Allocation Viewer]] – Catch GC spikes (15 min)
+- [[Heap Allocation Viewer|Heap-Allocation-Viewer]] – Catch GC spikes (15 min)
 - **Practice:** 2D platformer or top-down shooter
 
 ### **Month 2-3: Advanced** (20+ hours)
 
 Master architecture and optimization:
 
-- [[Event-Systems|Event Systems]] – ScriptableObject events vs
+- [[Event Systems|Event-Systems]] – ScriptableObject events vs
   DxMessaging (30 min)
 - [[ScriptableObjects|ScriptableObjects]] – Data-driven design (25 min)
-- [[Object-Pooling|Object Pooling]] – Eliminate spawn lag (18 min)
-- [[Assembly-Definitions|Assembly Definitions]] – Slash compile times
-- [[Animancer|Animancer]] or [[Odin-Inspector|Odin]] – Based on needs
+- [[Object Pooling|Object-Pooling]] – Eliminate spawn lag (18 min)
+- [[Assembly Definitions|Assembly-Definitions]] – Slash compile times
+- [[Animancer|Animancer]] or [[Odin|Odin-Inspector]] – Based on needs
 - **Practice:** Complete game with performance requirements
 
 ---
@@ -180,6 +180,6 @@ with Unity's ecosystem.
 
 ---
 
-**Ready to start?** → [[Best-Practices|Best Practices Guide]]
+**Ready to start?** → [[Best Practices Guide|Best-Practices]]
 
-**Want automation?** → [[Development-Tooling|Development Tooling]]
+**Want automation?** → [[Development Tooling|Development-Tooling]]

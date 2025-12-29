@@ -1266,9 +1266,9 @@ flowchart TD
 
 ### Architecture
 
-- **[[ScriptableObjects|ScriptableObjects Best Practices]]** - General ScriptableObject
+- **[[ScriptableObjects Best Practices|ScriptableObjects]]** - General ScriptableObject
   patterns
-- **[[Performance-and-Memory|Performance & Memory]]** - GC optimization strategies
+- **[[Performance & Memory|Performance-and-Memory]]** - GC optimization strategies
 
 ---
 

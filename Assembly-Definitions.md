@@ -81,7 +81,7 @@ Change one script → Unity recompiles ONE assembly → Wait 2 seconds → Test
 
 ### For Unity Developers of All Skill Levels
 
-**🌱 [[Assembly-Definitions-Getting-Started|Getting Started]]** — _15-minute read_
+**🌱 [[Getting Started|Assembly-Definitions-Getting-Started]]** — _15-minute read_
 
 - What problem do Assembly Definitions solve?
 - How Unity's compilation works (with and without asmdef)
@@ -90,7 +90,7 @@ Change one script → Unity recompiles ONE assembly → Wait 2 seconds → Test
 - Visual diagrams of compile-time improvements
 - Quick win: Reducing iteration time by 90%
 
-**💪 [[Assembly-Definitions-Core-Concepts|Core Concepts]]** — _25-minute read_
+**💪 [[Core Concepts|Assembly-Definitions-Core-Concepts]]** — _25-minute read_
 
 - Assembly Definition files (.asmdef)
 - Assembly Definition References (.asmref)
@@ -101,7 +101,7 @@ Change one script → Unity recompiles ONE assembly → Wait 2 seconds → Test
 - Assembly reload optimization
 - Precompiled assemblies and plugins
 
-**📖 [[Assembly-Definitions-Advanced|Advanced Techniques]]** — _30-minute read_
+**📖 [[Advanced Techniques|Assembly-Definitions-Advanced]]** — _30-minute read_
 
 - Complex dependency hierarchies
 - Version defines and conditional compilation
@@ -112,7 +112,7 @@ Change one script → Unity recompiles ONE assembly → Wait 2 seconds → Test
 - Package Manager integration
 - CI/CD considerations
 
-**🎯 [[Assembly-Definitions-Patterns|Common Patterns]]** — _Cookbook_
+**🎯 [[Common Patterns|Assembly-Definitions-Patterns]]** — _Cookbook_
 
 - Standard project structure patterns
 - Core/Gameplay/UI separation strategy
@@ -122,7 +122,7 @@ Change one script → Unity recompiles ONE assembly → Wait 2 seconds → Test
 - Package development patterns
 - Multi-platform projects
 
-**⚠️ [[Assembly-Definitions-Best-Practices|Best Practices & Pitfalls]]** — _What to do and what NOT to do_
+**⚠️ [[Best Practices & Pitfalls|Assembly-Definitions-Best-Practices]]** — _What to do and what NOT to do_
 
 - When to use (and not use) Assembly Definitions
 - Granularity: Too many vs too few assemblies
@@ -481,24 +481,24 @@ graph TD
 
 ### Beginner (30 minutes)
 
-1. Read [[Assembly-Definitions-Getting-Started|Getting Started]] — Understand the problem and solution
+1. Read [[Getting Started|Assembly-Definitions-Getting-Started]] — Understand the problem and solution
 2. Create your first assembly definition
 3. Measure compile time improvement
 4. Learn basic dependency management
 
 ### Intermediate (1-2 hours)
 
-1. Read [[Assembly-Definitions-Core-Concepts|Core Concepts]] — Master asmdef features
-2. Study [[Assembly-Definitions-Patterns|Common Patterns]] — Learn proven structures
+1. Read [[Core Concepts|Assembly-Definitions-Core-Concepts]] — Master asmdef features
+2. Study [[Common Patterns|Assembly-Definitions-Patterns]] — Learn proven structures
 3. Set up a 3-4 assembly project (Core/Gameplay/UI/Editor)
-4. Review [[Assembly-Definitions-Best-Practices|Best Practices]] — Avoid common mistakes
+4. Review [[Best Practices|Assembly-Definitions-Best-Practices]] — Avoid common mistakes
 
 ### Advanced (2+ hours)
 
-1. Deep dive into [[Assembly-Definitions-Advanced|Advanced Techniques]]
+1. Deep dive into [[Advanced Techniques|Assembly-Definitions-Advanced]]
 2. Master version defines and conditional compilation
 3. Study complex dependency hierarchies
-4. Read all of [[Assembly-Definitions-Best-Practices|Best Practices]]
+4. Read all of [[Best Practices|Assembly-Definitions-Best-Practices]]
 5. Migrate a real project to assembly definitions
 
 ---
@@ -566,15 +566,15 @@ from production experience.
 
 ## 🎯 Next Steps
 
-**New to Assembly Definitions?** → Start with [[Assembly-Definitions-Getting-Started|Getting Started]]
+**New to Assembly Definitions?** → Start with [[Getting Started|Assembly-Definitions-Getting-Started]]
 
-**Want to understand how they work?** → Read [[Assembly-Definitions-Core-Concepts|Core Concepts]]
+**Want to understand how they work?** → Read [[Core Concepts|Assembly-Definitions-Core-Concepts]]
 
-**Need to structure a real project?** → Browse [[Assembly-Definitions-Patterns|Common Patterns]]
+**Need to structure a real project?** → Browse [[Common Patterns|Assembly-Definitions-Patterns]]
 
-**Looking for advanced techniques?** → See [[Assembly-Definitions-Advanced|Advanced Techniques]]
+**Looking for advanced techniques?** → See [[Advanced Techniques|Assembly-Definitions-Advanced]]
 
-**Avoiding mistakes?** → Study [[Assembly-Definitions-Best-Practices|Best Practices & Pitfalls]]
+**Avoiding mistakes?** → Study [[Best Practices & Pitfalls|Assembly-Definitions-Best-Practices]]
 
 ---
 

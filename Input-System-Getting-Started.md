@@ -700,30 +700,30 @@ then switch to "Input System Package (New)" when done.
 ### Q: Will the Input System work on mobile?
 
 **A:** Yes! The Input System supports touch input, accelerometer, gyroscope, and on-screen controls.
-See [[Input-System-Advanced#mobile-input|Advanced Techniques]] for details.
+See [[Advanced Techniques|Input-System-Advanced#mobile-input]] for details.
 
 ### Q: Can I rebind controls at runtime?
 
 **A:** Yes! The Input System has a full rebinding API. Players can remap any action to any
-button/key. See [[Input-System-Advanced#runtime-rebinding|Advanced Techniques]] for a complete
+button/key. See [[Advanced Techniques|Input-System-Advanced#runtime-rebinding]] for a complete
 guide.
 
 ### Q: Does it work with Unity UI?
 
 **A:** Yes! The Input System integrates seamlessly with both legacy Unity UI and UI Toolkit. See
-[[Input-System-Patterns#menu-navigation|Common Patterns]] for setup.
+[[Common Patterns|Input-System-Patterns#menu-navigation]] for setup.
 
 ### Q: How do I handle multiple players?
 
 **A:** Use the **PlayerInputManager** component to spawn players dynamically, or manually create
 multiple **PlayerInput** components. See
-[[Input-System-Advanced#multiplayer|Advanced Techniques]] for details.
+[[Advanced Techniques|Input-System-Advanced#multiplayer]] for details.
 
 ### Q: What about Steam Input API?
 
 **A:** The Input System can integrate with Steam Input for advanced controller glyphs and Steam Deck
 support. The IshoBoy project demonstrates this — see `KInputService.cs` for an example. More details
-in [[Input-System-Advanced#steam-input|Advanced Techniques]].
+in [[Advanced Techniques|Input-System-Advanced#steam-input]].
 
 ### Q: Is it slower than Input.GetKey()?
 
@@ -741,13 +741,13 @@ to the server, then replay on clients.
 
 Now that you've created your first Input Actions and built a basic player controller:
 
-1. **[[Input-System-Core-Concepts|Core Concepts]]** — Deep dive into Action Types, Control Schemes,
+1. **[[Core Concepts|Input-System-Core-Concepts]]** — Deep dive into Action Types, Control Schemes,
    Processors, and Interactions
-2. **[[Input-System-Patterns|Common Patterns]]** — Ready-to-use patterns for movement, aiming,
+2. **[[Common Patterns|Input-System-Patterns]]** — Ready-to-use patterns for movement, aiming,
    menus, and more
-3. **[[Input-System-Advanced|Advanced Techniques]]** — Runtime rebinding, multiplayer, mobile,
+3. **[[Advanced Techniques|Input-System-Advanced]]** — Runtime rebinding, multiplayer, mobile,
    and Steam Input
-4. **[[Input-System-Troubleshooting|Troubleshooting]]** — Solutions to common problems and optimization
+4. **[[Troubleshooting|Input-System-Troubleshooting]]** — Solutions to common problems and optimization
    tips
 
 ## Quick Reference Card
@@ -788,5 +788,5 @@ void OnDestroy()
 
 ---
 
-**Ready to dive deeper?** Continue to [[Input-System-Core-Concepts|Core Concepts]] to understand how the
+**Ready to dive deeper?** Continue to [[Core Concepts|Input-System-Core-Concepts]] to understand how the
 Input System really works!

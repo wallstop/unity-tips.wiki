@@ -65,7 +65,7 @@ public void OnJump(InputValue value)
 ```
 
 > Need a refresher later? Jump back from any guide via
-> [[Input-System-Core-Concepts#action-types|Action Types]].
+> [[Action Types|Input-System-Core-Concepts#action-types]].
 
 ---
 
@@ -224,5 +224,5 @@ The Input System can listen to many devices at once. A few tips:
 
 ---
 
-**Next:** Continue to [[Input-System-Advanced|Advanced Techniques]] for rebinding, multiplayer,
+**Next:** Continue to [[Advanced Techniques|Input-System-Advanced]] for rebinding, multiplayer,
 mobile, and more.
