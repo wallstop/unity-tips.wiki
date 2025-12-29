@@ -85,44 +85,44 @@ Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then ad
 
 | Tool                                                                  | Problem It Solves                             | Cost |
 | --------------------------------------------------------------------- | --------------------------------------------- | ---- |
-| [[Best Practices|Best-Practices]]                     | Avoid Unity's hidden bugs & pitfalls          | FREE |
-| [[CSharpier|CSharpier]]                           | Stop debating code style, auto-format on save | FREE |
-| [[EditorConfig|EditorConfig]]                     | Enforce naming conventions across team        | FREE |
-| [[Heap Allocation Viewer|Heap-Allocation-Viewer]] | Catch GC allocations before they ship         | FREE |
+| [[Best Practices\|Best-Practices]]                     | Avoid Unity's hidden bugs & pitfalls          | FREE |
+| [[CSharpier\|CSharpier]]                           | Stop debating code style, auto-format on save | FREE |
+| [[EditorConfig\|EditorConfig]]                     | Enforce naming conventions across team        | FREE |
+| [[Heap Allocation Viewer\|Heap-Allocation-Viewer]] | Catch GC allocations before they ship         | FREE |
 
 ### **Workflow & Speed**
 
 | Tool                                                          | Problem It Solves                               | Cost   |
 | ------------------------------------------------------------- | ----------------------------------------------- | ------ |
-| [[Hot Reload|Hot-Reload]]                     | Stop waiting for recompiles (2-3 hrs/day saved) | $10/mo |
-| [[Assembly Definitions|Assembly-Definitions]] | Cut compile time by 10-100x                     | FREE   |
-| [[NuGet For Unity|NuGet-for-Unity]]       | Use .NET packages in Unity projects             | FREE   |
-| [[Unity Helpers|Unity-Helpers]]               | Eliminate boilerplate (auto-wiring, pooling)    | FREE   |
+| [[Hot Reload\|Hot-Reload]]                     | Stop waiting for recompiles (2-3 hrs/day saved) | $10/mo |
+| [[Assembly Definitions\|Assembly-Definitions]] | Cut compile time by 10-100x                     | FREE   |
+| [[NuGet For Unity\|NuGet-for-Unity]]       | Use .NET packages in Unity projects             | FREE   |
+| [[Unity Helpers\|Unity-Helpers]]               | Eliminate boilerplate (auto-wiring, pooling)    | FREE   |
 
 ### **Animation & Polish**
 
 | Tool                                      | Problem It Solves                               | Cost |
 | ----------------------------------------- | ----------------------------------------------- | ---- |
-| [[Animancer|Animancer]]   | Replace Animator Controller spaghetti with code | ~$75 |
-| [[PrimeTween|PrimeTween]] | Zero-allocation tweens & sequences              | FREE |
-| [[Feel|Feel]]             | Add screen shake, particles, juice fast         | €46  |
+| [[Animancer\|Animancer]]   | Replace Animator Controller spaghetti with code | ~$75 |
+| [[PrimeTween\|PrimeTween]] | Zero-allocation tweens & sequences              | FREE |
+| [[Feel\|Feel]]             | Add screen shake, particles, juice fast         | €46  |
 
 ### **Performance & Debugging**
 
 | Tool                                                        | Problem It Solves                         | Cost |
 | ----------------------------------------------------------- | ----------------------------------------- | ---- |
-| [[Graphy|Graphy]]                           | Monitor FPS/memory/audio in real-time     | FREE |
-| [[Better Build Info PRO|Better-Build-Info]] | Find what's bloating your build size      | ~$30 |
-| [[Asset Usage Finder|Asset-Usage-Finder]]   | See where assets are used before deleting | ~$20 |
+| [[Graphy\|Graphy]]                           | Monitor FPS/memory/audio in real-time     | FREE |
+| [[Better Build Info PRO\|Better-Build-Info]] | Find what's bloating your build size      | ~$30 |
+| [[Asset Usage Finder\|Asset-Usage-Finder]]   | See where assets are used before deleting | ~$20 |
 
 ### **Architecture & Scale**
 
 | Tool                                                                  | Problem It Solves                                            | Cost |
 | --------------------------------------------------------------------- | ------------------------------------------------------------ | ---- |
-| [[Event Systems Comparison|Event-Systems]] | ScriptableObject events vs DxMessaging (DxMessaging wins)    | FREE |
-| [[DxMessaging|DxMessaging]]                           | Type-safe messaging without memory leaks (superior approach) | FREE |
-| [[Odin Inspector|Odin-Inspector]]                               | Serialize dictionaries, custom editors                       | ~$55 |
-| [[Input System|Input-System]]                         | Modern input with rebinding support                          | FREE |
+| [[Event Systems Comparison\|Event-Systems]] | ScriptableObject events vs DxMessaging (DxMessaging wins)    | FREE |
+| [[DxMessaging\|DxMessaging]]                           | Type-safe messaging without memory leaks (superior approach) | FREE |
+| [[Odin Inspector\|Odin-Inspector]]                               | Serialize dictionaries, custom editors                       | ~$55 |
+| [[Input System\|Input-System]]                         | Modern input with rebinding support                          | FREE |
 
 ## 🎯 Recommended Tool Stacks
 

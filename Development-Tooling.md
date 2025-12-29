@@ -23,10 +23,10 @@ your workflow so you can focus on building games.
 
 | Tool                                                     | Problem                                  | Solution                                | Time Saved        |
 | -------------------------------------------------------- | ---------------------------------------- | --------------------------------------- | ----------------- |
-| [[CSharpier|CSharpier]]                           | "Move that brace!" in every PR           | Auto-format on save, 100% consistent    | 5-10 min/day      |
-| [[EditorConfig|EditorConfig]]                     | Inconsistent naming breaks searchability | IDE warnings for style violations       | 3-5 min/day       |
-| [[NuGet For Unity|NuGet-for-Unity]]               | Can't use .NET ecosystem in Unity        | Install any NuGet package via UPM       | Hours per feature |
-| [[Heap Allocation Viewer|Heap-Allocation-Viewer]] | GC spikes cause frame drops              | See allocations highlighted as you type | 1-2 hrs profiling |
+| [[CSharpier\|CSharpier]]                           | "Move that brace!" in every PR           | Auto-format on save, 100% consistent    | 5-10 min/day      |
+| [[EditorConfig\|EditorConfig]]                     | Inconsistent naming breaks searchability | IDE warnings for style violations       | 3-5 min/day       |
+| [[NuGet For Unity\|NuGet-for-Unity]]               | Can't use .NET ecosystem in Unity        | Install any NuGet package via UPM       | Hours per feature |
+| [[Heap Allocation Viewer\|Heap-Allocation-Viewer]] | GC spikes cause frame drops              | See allocations highlighted as you type | 1-2 hrs profiling |
 
 ## Quick Start (15 minutes)
 

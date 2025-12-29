@@ -482,14 +482,14 @@ zero allocations, and compile-time type safety.
 
 | ❌ Anti-Pattern                          | ✓ Correct Pattern                         | Document                                     |
 | ---------------------------------------- | ----------------------------------------- | -------------------------------------------- |
-| `public int health;`                     | `[SerializeField] private int maxHealth;` | [[Serialization|Serialization]]       |
-| `if (obj is null)`                       | `if (obj == null)`                        | [[Null Checks|Null-Checks]]           |
-| `void Update() { GetComponent<>()... }`  | Cache in `Awake()`                        | [[Component Access|Component-Access]] |
-| `void Update() { rb.AddForce()... }`     | `void FixedUpdate()`                      | [[Physics|Physics]]                   |
-| `void Awake() { FindOtherObject()... }`  | `void Start()`                            | [[Lifecycle|Lifecycle-Methods]]       |
-| `StartCoroutine(Flash());`               | `flashCo = StartCoroutine(Flash());`      | [[Coroutines|Coroutines]]             |
-| `void Update() { text = "Score:" + s; }` | Update only when changed                  | [[Performance|Performance-and-Memory]]    |
-| `transform.position = newPos;` (with RB) | `rb.MovePosition(newPos);`                | [[Physics|Physics]]                   |
+| `public int health;`                     | `[SerializeField] private int maxHealth;` | [[Serialization\|Serialization]]       |
+| `if (obj is null)`                       | `if (obj == null)`                        | [[Null Checks\|Null-Checks]]           |
+| `void Update() { GetComponent<>()... }`  | Cache in `Awake()`                        | [[Component Access\|Component-Access]] |
+| `void Update() { rb.AddForce()... }`     | `void FixedUpdate()`                      | [[Physics\|Physics]]                   |
+| `void Awake() { FindOtherObject()... }`  | `void Start()`                            | [[Lifecycle\|Lifecycle-Methods]]       |
+| `StartCoroutine(Flash());`               | `flashCo = StartCoroutine(Flash());`      | [[Coroutines\|Coroutines]]             |
+| `void Update() { text = "Score:" + s; }` | Update only when changed                  | [[Performance\|Performance-and-Memory]]    |
+| `transform.position = newPos;` (with RB) | `rb.MovePosition(newPos);`                | [[Physics\|Physics]]                   |
 
 ## 💡 Philosophy
 

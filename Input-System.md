@@ -392,16 +392,16 @@ public class PlayerController : MonoBehaviour
 
 | Use Case                        | Recommended Approach                          | Guide Section                                                        |
 | ------------------------------- | --------------------------------------------- | -------------------------------------------------------------------- |
-| **2D/3D character movement**    | Composite Binding (WASD/Arrow Keys → Vector2) | [[Common Patterns|Input-System-Patterns#character-movement]]        |
-| **Jump/shoot/interact buttons** | Button action with `.performed` event         | [[Core Concepts|Input-System-Core-Concepts#action-types]]                  |
-| **Camera/aim controls**         | Value action (Vector2) with Delta processor   | [[Common Patterns|Input-System-Patterns#camera-controls]]           |
-| **Menu navigation**             | UI Action Map with Submit/Cancel actions      | [[Common Patterns|Input-System-Patterns#menu-navigation]]           |
-| **Gamepad support**             | Control Schemes with automatic switching      | [[Core Concepts|Input-System-Core-Concepts#control-schemes]]               |
-| **Runtime control rebinding**   | Rebinding Operations API                      | [[Advanced Techniques|Input-System-Advanced#runtime-rebinding]] |
-| **Local multiplayer**           | Multiple PlayerInput components               | [[Advanced Techniques|Input-System-Advanced#multiplayer]]       |
-| **Mobile touch controls**       | Touch Action + On-Screen Controls             | [[Advanced Techniques|Input-System-Advanced#mobile-input]]      |
-| **Charging attacks**            | Hold Interaction with duration                | [[Common Patterns|Input-System-Patterns#charging-attacks]]          |
-| **Context-sensitive actions**   | Action Map switching                          | [[Common Patterns|Input-System-Patterns#context-actions]]           |
+| **2D/3D character movement**    | Composite Binding (WASD/Arrow Keys → Vector2) | [[Common Patterns\|Input-System-Patterns#character-movement]]        |
+| **Jump/shoot/interact buttons** | Button action with `.performed` event         | [[Core Concepts\|Input-System-Core-Concepts#action-types]]                  |
+| **Camera/aim controls**         | Value action (Vector2) with Delta processor   | [[Common Patterns\|Input-System-Patterns#camera-controls]]           |
+| **Menu navigation**             | UI Action Map with Submit/Cancel actions      | [[Common Patterns\|Input-System-Patterns#menu-navigation]]           |
+| **Gamepad support**             | Control Schemes with automatic switching      | [[Core Concepts\|Input-System-Core-Concepts#control-schemes]]               |
+| **Runtime control rebinding**   | Rebinding Operations API                      | [[Advanced Techniques\|Input-System-Advanced#runtime-rebinding]] |
+| **Local multiplayer**           | Multiple PlayerInput components               | [[Advanced Techniques\|Input-System-Advanced#multiplayer]]       |
+| **Mobile touch controls**       | Touch Action + On-Screen Controls             | [[Advanced Techniques\|Input-System-Advanced#mobile-input]]      |
+| **Charging attacks**            | Hold Interaction with duration                | [[Common Patterns\|Input-System-Patterns#charging-attacks]]          |
+| **Context-sensitive actions**   | Action Map switching                          | [[Common Patterns\|Input-System-Patterns#context-actions]]           |
 
 ---
 

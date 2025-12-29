@@ -369,15 +369,15 @@ arm.NormalizedTime = time;
 
 | Use Case                                 | Recommended Approach        | Guide Section                                                                          |
 | ---------------------------------------- | --------------------------- | -------------------------------------------------------------------------------------- |
-| **Directional animations** (same length) | **Preserve NormalizedTime** | **[[Code Examples|Animancer-Code-Examples#directional-animation-switching-seamless]]** ⭐ |
-| Simple character (3-5 animations)        | Direct Play() calls         | [[Code Examples|Animancer-Code-Examples#basic-character-controller]]                      |
-| Complex character (6+ states)            | Animancer FSM               | [[Advanced Techniques|Animancer-Advanced#state-machines]]                      |
-| Smooth movement blending                 | Linear Mixer                | [[Advanced Techniques|Animancer-Advanced#mixers-and-blending]]                 |
-| Attack combos                            | Event chaining              | [[Code Examples|Animancer-Code-Examples#combat-system]]                                   |
-| Upper body actions (wave, aim)           | Animation Layers            | [[Advanced Techniques|Animancer-Advanced#animation-layers]]                    |
-| Multi-sprite character                   | Normalized time sync        | [[Code Examples|Animancer-Code-Examples#multi-sprite-character]]                          |
-| Footsteps/sound effects                  | SharedEvents                | [[Code Examples|Animancer-Code-Examples#footstep-system]]                                 |
-| Object pooling                           | ActionOnDisable             | [[Code Examples|Animancer-Code-Examples#object-pooling-with-animancer]]                   |
+| **Directional animations** (same length) | **Preserve NormalizedTime** | **[[Code Examples\|Animancer-Code-Examples#directional-animation-switching-seamless]]** ⭐ |
+| Simple character (3-5 animations)        | Direct Play() calls         | [[Code Examples\|Animancer-Code-Examples#basic-character-controller]]                      |
+| Complex character (6+ states)            | Animancer FSM               | [[Advanced Techniques\|Animancer-Advanced#state-machines]]                      |
+| Smooth movement blending                 | Linear Mixer                | [[Advanced Techniques\|Animancer-Advanced#mixers-and-blending]]                 |
+| Attack combos                            | Event chaining              | [[Code Examples\|Animancer-Code-Examples#combat-system]]                                   |
+| Upper body actions (wave, aim)           | Animation Layers            | [[Advanced Techniques\|Animancer-Advanced#animation-layers]]                    |
+| Multi-sprite character                   | Normalized time sync        | [[Code Examples\|Animancer-Code-Examples#multi-sprite-character]]                          |
+| Footsteps/sound effects                  | SharedEvents                | [[Code Examples\|Animancer-Code-Examples#footstep-system]]                                 |
+| Object pooling                           | ActionOnDisable             | [[Code Examples\|Animancer-Code-Examples#object-pooling-with-animancer]]                   |
 
 ---
 
