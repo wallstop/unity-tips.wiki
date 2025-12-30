@@ -8,39 +8,39 @@ learning order** from beginner to advanced topics.
 
 ### Foundation (Start Here!)
 
-1. [[**Lifecycle Methods**|Lifecycle-Methods]] - Awake vs Start, Update vs FixedUpdate
-2. [[**Null Checks**|Null-Checks]] - Unity's "fake null" and safe comparison patterns
-3. [[**Component Access**|Component-Access]] - Efficient component lookup and caching
-4. [[**Serialization**|Serialization]] - SerializeField vs public, Inspector organization
+1. [[Lifecycle Methods|Lifecycle-Methods]] - Awake vs Start, Update vs FixedUpdate
+2. [[Null Checks|Null-Checks]] - Unity's "fake null" and safe comparison patterns
+3. [[Component Access|Component-Access]] - Efficient component lookup and caching
+4. [[Serialization]] - SerializeField vs public, Inspector organization
 
 ### Core Patterns
 
-1. [[**Coroutines**|Coroutines]] - Time-based operations and async workflows
-2. [[**Physics**|Physics]] - Proper physics update loops and force application
-3. [[**Performance & Memory**|Performance-and-Memory]] - GC, allocations, and optimization
+1. [[Coroutines]] - Time-based operations and async workflows
+2. [[Physics]] - Proper physics update loops and force application
+3. [[Performance & Memory|Performance-and-Memory]] - GC, allocations, and optimization
 
 ### Advanced Patterns
 
-1. [[**ScriptableObjects**|ScriptableObjects]] - Data-driven design and shared configuration
-2. [[**Object Pooling**|Object-Pooling]] - Performance optimization for frequent spawning
-3. [[**Event Systems**|Event-Systems]] - ScriptableObject Events vs DxMessaging comparison
+1. [[ScriptableObjects]] - Data-driven design and shared configuration
+2. [[Object Pooling|Object-Pooling]] - Performance optimization for frequent spawning
+3. [[Event Systems|Event-Systems]] - ScriptableObject Events vs DxMessaging comparison
 
 ### Systems & Architecture
 
-1. [[**Addressables**|Addressables]] - Memory-safe asset streaming and live content updates
-2. [[**Scene Organization**|Scene-Loading]] - Additive loading and collaboration-friendly
+1. [[Addressables]] - Memory-safe asset streaming and live content updates
+2. [[Scene Organization|Scene-Loading]] - Additive loading and collaboration-friendly
    layouts
-3. [[**Jobs & Burst**|Jobs-and-Burst]] - Parallelize CPU-heavy work with native performance
-4. [[**Async/Await**|Async-Await]] - Background tasks without breaking Unity's main thread
+3. [[Jobs & Burst|Jobs-and-Burst]] - Parallelize CPU-heavy work with native performance
+4. [[Async/Await|Async-Await]] - Background tasks without breaking Unity's main thread
 
 ### Production Excellence
 
-1. [[**Profiling Workflow**|Profiling]] - Instrument performance and catch regressions early
-2. [[**Automated Testing & CI**|Testing-and-CI]] - Keep builds stable with headless
+1. [[Profiling Workflow|Profiling]] - Instrument performance and catch regressions early
+2. [[Automated Testing & CI|Testing-and-CI]] - Keep builds stable with headless
    tests
-3. [[**Input Architecture**|Input-Architecture]] - Action-based controls, rebinding, and
+3. [[Input Architecture|Input-Architecture]] - Action-based controls, rebinding, and
    multiplayer
-4. [[**Save/Load & Versioning**|Save-Load]] - Durable data with Protobuf and Unity Helpers
+4. [[Save/Load & Versioning|Save-Load]] - Durable data with Protobuf and Unity Helpers
 
 ## 🎯 Quick Start Guide
 
@@ -63,7 +63,7 @@ learning order** from beginner to advanced topics.
    - Prevents performance issues from day one
    - Learn good habits early
 
-4. **[[Serialization|Serialization]]** - Use `[SerializeField] private` not `public`
+4. **[[Serialization]]** - Use `[SerializeField] private` not `public`
    - Keeps your code clean and maintainable
    - Proper encapsulation from the start
 
@@ -71,17 +71,17 @@ learning order** from beginner to advanced topics.
 
 **After the Foundation**, learn these core patterns:
 
-1. **[[Coroutines|Coroutines]]** - Handle time-based operations properly
-2. **[[Physics|Physics]]** - Master the physics system
+1. **[[Coroutines]]** - Handle time-based operations properly
+2. **[[Physics]]** - Master the physics system
 3. **[[Performance|Performance-and-Memory]]** - Write efficient code
 
 ### Advanced Developers
 
 **Finally**, master these architectural patterns:
 
-1. **[[ScriptableObjects|ScriptableObjects]]** - Build flexible, data-driven systems
+1. **[[ScriptableObjects]]** - Build flexible, data-driven systems
 2. **[[Object Pooling|Object-Pooling]]** - Eliminate GC spikes
-3. **[[Addressables|Addressables]]** - Stream assets and manage memory proactively
+3. **[[Addressables]]** - Stream assets and manage memory proactively
 4. **[[Scene Organization|Scene-Loading]]** - Structure additive scenes for seamless loads
 5. **[[Jobs & Burst|Jobs-and-Burst]]** - Parallelize CPU-heavy work safely
 6. **[[Async/Await|Async-Await]]** - Keep async workflows responsive on the main thread
@@ -124,7 +124,7 @@ void Update() { rb.AddForce(Vector3.forward); }
 void FixedUpdate() { rb.AddForce(Vector3.forward); }
 ```
 
-**📖 Read**: [[Physics|Physics#update-vs-fixedupdate]]
+**📖 Read**: [[Physics#update-vs-fixedupdate]]
 
 ### 4. Public Fields Everywhere
 
@@ -137,7 +137,7 @@ public int health = 100;
 public int MaxHealth => maxHealth;
 ```
 
-**📖 Read**: [[Serialization|Serialization#serializefield-vs-public]]
+**📖 Read**: [[Serialization#serializefield-vs-public]]
 
 ### 5. Not Storing Coroutine References
 
@@ -150,7 +150,7 @@ Coroutine flashCo = StartCoroutine(FlashRed());
 if (flashCo != null) StopCoroutine(flashCo);
 ```
 
-**📖 Read**: [[Coroutines|Coroutines#1-always-store-the-coroutine-reference]]
+**📖 Read**: [[Coroutines#1-always-store-the-coroutine-reference]]
 
 ### 6. Accessing Other Objects in Awake
 
@@ -207,7 +207,7 @@ public class Enemy : MonoBehaviour
 }
 ```
 
-**📖 Read**: [[ScriptableObjects|ScriptableObjects#when-not-to-use-scriptableobjects]]
+**📖 Read**: [[ScriptableObjects#when-not-to-use-scriptableobjects]]
 
 ### 10. Not Disposing Object Pools
 
@@ -415,9 +415,9 @@ zero allocations, and compile-time type safety.
 1. [[Lifecycle Methods|Lifecycle-Methods]] - 15 min
 2. [[Null Checks|Null-Checks]] - 10 min
 3. [[Component Access|Component-Access]] - 15 min
-4. [[Serialization|Serialization]] - 12 min
-5. [[Coroutines|Coroutines]] - 20 min (basics)
-6. [[Physics|Physics]] - 18 min (basics)
+4. [[Serialization]] - 12 min
+5. [[Coroutines]] - 20 min (basics)
+6. [[Physics]] - 18 min (basics)
 
 **Practice Project**: Simple character controller with health system
 
@@ -428,10 +428,10 @@ zero allocations, and compile-time type safety.
 **Goal**: Master common patterns
 
 - Complete Beginner path
-- Deep dive: [[Coroutines|Coroutines]] - All sections
-- Deep dive: [[Physics|Physics]] - All sections
+- Deep dive: [[Coroutines]] - All sections
+- Deep dive: [[Physics]] - All sections
 - Start: [[Performance|Performance-and-Memory]] - String operations
-- Start: [[ScriptableObjects|ScriptableObjects]] - Basic patterns
+- Start: [[ScriptableObjects]] - Basic patterns
 
 **Practice Project**: 2D platformer or top-down shooter
 
@@ -443,7 +443,7 @@ zero allocations, and compile-time type safety.
 
 - Complete all previous paths
 - Master: [[Performance|Performance-and-Memory]] - All optimizations
-- Master: [[ScriptableObjects|ScriptableObjects]] - Event systems, runtime sets
+- Master: [[ScriptableObjects]] - Event systems, runtime sets
 - Master: [[Object Pooling|Object-Pooling]] - Full implementation
 
 **Practice Project**: Mobile game or VR experience with performance requirements
@@ -452,22 +452,22 @@ zero allocations, and compile-time type safety.
 
 ### Setting Up a Character Controller
 
-1. ✓ Add `[RequireComponent(typeof(Rigidbody))]` ([[Serialization|Serialization]])
+1. ✓ Add `[RequireComponent(typeof(Rigidbody))]` ([[Serialization]])
 2. ✓ Cache Rigidbody in `Awake()` ([[Lifecycle|Lifecycle-Methods]],
    [[Component Access|Component-Access]])
 3. ✓ Read input in `Update()` ([[Lifecycle|Lifecycle-Methods]])
-4. ✓ Apply forces in `FixedUpdate()` ([[Physics|Physics]])
-5. ✓ Use `MovePosition()` for kinematic movement ([[Physics|Physics]])
+4. ✓ Apply forces in `FixedUpdate()` ([[Physics]])
+5. ✓ Use `MovePosition()` for kinematic movement ([[Physics]])
 6. ✓ Null-check ground detection ([[Null Checks|Null-Checks]])
 
 ### Creating a Reusable Enemy System
 
-1. ✓ Create EnemyData ScriptableObject ([[ScriptableObjects|ScriptableObjects]])
-2. ✓ Use `[SerializeField] private` for config ([[Serialization|Serialization]])
+1. ✓ Create EnemyData ScriptableObject ([[ScriptableObjects]])
+2. ✓ Use `[SerializeField] private` for config ([[Serialization]])
 3. ✓ Cache components in `Awake()` ([[Lifecycle|Lifecycle-Methods]],
    [[Component Access|Component-Access]])
 4. ✓ Use ObjectPool for spawning ([[Object Pooling|Object-Pooling]])
-5. ✓ Store coroutine references ([[Coroutines|Coroutines]])
+5. ✓ Store coroutine references ([[Coroutines]])
 6. ✓ Check null after yields ([[Null Checks|Null-Checks]])
 7. ✓ Unsubscribe events in `OnDisable()` ([[Lifecycle|Lifecycle-Methods]])
 
@@ -484,14 +484,14 @@ zero allocations, and compile-time type safety.
 
 | ❌ Anti-Pattern                          | ✓ Correct Pattern                         | Document                                     |
 | ---------------------------------------- | ----------------------------------------- | -------------------------------------------- |
-| `public int health;`                     | `[SerializeField] private int maxHealth;` | [[Serialization\|Serialization]]       |
+| `public int health;`                     | `[SerializeField] private int maxHealth;` | [[Serialization]]       |
 | `if (obj is null)`                       | `if (obj == null)`                        | [[Null Checks\|Null-Checks]]           |
 | `void Update() { GetComponent<>()... }`  | Cache in `Awake()`                        | [[Component Access\|Component-Access]] |
-| `void Update() { rb.AddForce()... }`     | `void FixedUpdate()`                      | [[Physics\|Physics]]                   |
+| `void Update() { rb.AddForce()... }`     | `void FixedUpdate()`                      | [[Physics]]                   |
 | `void Awake() { FindOtherObject()... }`  | `void Start()`                            | [[Lifecycle\|Lifecycle-Methods]]       |
-| `StartCoroutine(Flash());`               | `flashCo = StartCoroutine(Flash());`      | [[Coroutines\|Coroutines]]             |
+| `StartCoroutine(Flash());`               | `flashCo = StartCoroutine(Flash());`      | [[Coroutines]]             |
 | `void Update() { text = "Score:" + s; }` | Update only when changed                  | [[Performance\|Performance-and-Memory]]    |
-| `transform.position = newPos;` (with RB) | `rb.MovePosition(newPos);`                | [[Physics\|Physics]]                   |
+| `transform.position = newPos;` (with RB) | `rb.MovePosition(newPos);`                | [[Physics]]                   |
 
 ## 💡 Philosophy
 

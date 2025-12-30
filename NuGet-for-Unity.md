@@ -41,7 +41,7 @@ the workflow seamless.
   `PlayerSettings → Api Compatibility Level` to `.NET Standard 2.1` or above in supported versions.
 - Pair with CI: include the `Packages/NuGet` folder in source control so build machines avoid
   re-downloading dependencies.
-- Combine with [[EditorConfig|EditorConfig]] and [[CSharpier|CSharpier]] to enforce
+- Combine with [[EditorConfig]] and [[CSharpier]] to enforce
   cross-team standards while consuming wider .NET tooling.
 
 ---

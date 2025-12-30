@@ -59,17 +59,17 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - **Tool Documentation**
 
-  - [[Animancer|Animancer]] - Code-driven animation system (~$75)
+  - [[Animancer]] - Code-driven animation system (~$75)
   - [[Assembly Definitions|Assembly-Definitions]] - Compile time optimization (FREE)
   - [[Asset Usage Finder|Asset-Usage-Finder]] - Asset dependency tracking (~$20)
   - [[Better Build Info PRO|Better-Build-Info]] - Build size analysis (~$30)
-  - [[DxMessaging|DxMessaging]] - Type-safe messaging system (FREE)
-  - [[Feel|Feel]] - Game juice and feedback system (€46)
-  - [[Graphy|Graphy]] - Runtime performance monitoring (FREE)
+  - [[DxMessaging]] - Type-safe messaging system (FREE)
+  - [[Feel]] - Game juice and feedback system (€46)
+  - [[Graphy]] - Runtime performance monitoring (FREE)
   - [[Hot Reload|Hot-Reload]] - Live code reloading ($10/mo)
   - [[Input System|Input-System]] - Modern input handling (FREE)
   - [[Odin Inspector|Odin-Inspector]] - Advanced serialization and editors (~$55)
-  - [[PrimeTween|PrimeTween]] - Zero-allocation tweening (FREE)
+  - [[PrimeTween]] - Zero-allocation tweening (FREE)
   - [[Unity Helpers|Unity-Helpers]] - Utility library (FREE)
 
 - **Development Tooling Documentation**

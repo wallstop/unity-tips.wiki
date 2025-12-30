@@ -61,13 +61,13 @@ Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then ad
 
 ### **2D Game?** → Add Polish (30 min)
 
-1. [[Animancer|Animancer]] – Code-driven animation (no Animator spaghetti)
-2. [[Feel|Feel]] – Screen shake, particles, juice
-3. [[PrimeTween|PrimeTween]] – Zero-allocation tweens
+1. [[Animancer]] – Code-driven animation (no Animator spaghetti)
+2. [[Feel]] – Screen shake, particles, juice
+3. [[PrimeTween]] – Zero-allocation tweens
 
 ### **Performance Issues?** → Optimize (1 hour)
 
-1. [[Graphy|Graphy]] – Real-time FPS/memory graphs (FREE)
+1. [[Graphy]] – Real-time FPS/memory graphs (FREE)
 2. [[Heap Allocation Viewer|Heap-Allocation-Viewer]] – Catch GC spikes in IDE
 3. [[Object Pooling|Object-Pooling]] – Eliminate spawn stutters
 
@@ -86,8 +86,8 @@ Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then ad
 | Tool                                                                  | Problem It Solves                             | Cost |
 | --------------------------------------------------------------------- | --------------------------------------------- | ---- |
 | [[Best Practices\|Best-Practices]]                     | Avoid Unity's hidden bugs & pitfalls          | FREE |
-| [[CSharpier\|CSharpier]]                           | Stop debating code style, auto-format on save | FREE |
-| [[EditorConfig\|EditorConfig]]                     | Enforce naming conventions across team        | FREE |
+| [[CSharpier]]                           | Stop debating code style, auto-format on save | FREE |
+| [[EditorConfig]]                     | Enforce naming conventions across team        | FREE |
 | [[Heap Allocation Viewer\|Heap-Allocation-Viewer]] | Catch GC allocations before they ship         | FREE |
 
 ### **Workflow & Speed**
@@ -103,15 +103,15 @@ Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then ad
 
 | Tool                                      | Problem It Solves                               | Cost |
 | ----------------------------------------- | ----------------------------------------------- | ---- |
-| [[Animancer\|Animancer]]   | Replace Animator Controller spaghetti with code | ~$75 |
-| [[PrimeTween\|PrimeTween]] | Zero-allocation tweens & sequences              | FREE |
-| [[Feel\|Feel]]             | Add screen shake, particles, juice fast         | €46  |
+| [[Animancer]]   | Replace Animator Controller spaghetti with code | ~$75 |
+| [[PrimeTween]] | Zero-allocation tweens & sequences              | FREE |
+| [[Feel]]             | Add screen shake, particles, juice fast         | €46  |
 
 ### **Performance & Debugging**
 
 | Tool                                                        | Problem It Solves                         | Cost |
 | ----------------------------------------------------------- | ----------------------------------------- | ---- |
-| [[Graphy\|Graphy]]                           | Monitor FPS/memory/audio in real-time     | FREE |
+| [[Graphy]]                           | Monitor FPS/memory/audio in real-time     | FREE |
 | [[Better Build Info PRO\|Better-Build-Info]] | Find what's bloating your build size      | ~$30 |
 | [[Asset Usage Finder\|Asset-Usage-Finder]]   | See where assets are used before deleting | ~$20 |
 
@@ -120,7 +120,7 @@ Start with [[Best Practices|Best-Practices]] to avoid 80% of Unity bugs, then ad
 | Tool                                                                  | Problem It Solves                                            | Cost |
 | --------------------------------------------------------------------- | ------------------------------------------------------------ | ---- |
 | [[Event Systems Comparison\|Event-Systems]] | ScriptableObject events vs DxMessaging (DxMessaging wins)    | FREE |
-| [[DxMessaging\|DxMessaging]]                           | Type-safe messaging without memory leaks (superior approach) | FREE |
+| [[DxMessaging]]                           | Type-safe messaging without memory leaks (superior approach) | FREE |
 | [[Odin Inspector\|Odin-Inspector]]                               | Serialize dictionaries, custom editors                       | ~$55 |
 | [[Input System\|Input-System]]                         | Modern input with rebinding support                          | FREE |
 
@@ -146,16 +146,16 @@ Start here regardless of experience level:
 2. [[Null Checks|Null-Checks]] – Unity's "fake null" (10 min)
 3. [[Component Access|Component-Access]] – Cache, don't call repeatedly
    (15 min)
-4. [[CSharpier|CSharpier]] – Auto-format on save (10 min)
+4. [[CSharpier]] – Auto-format on save (10 min)
 5. **Practice:** Build a character controller
 
 ### **Month 1: Core Patterns** (10 hours)
 
 Add essential Unity patterns:
 
-- [[Coroutines|Coroutines]] – Time-based operations (20 min)
-- [[Physics|Physics]] – FixedUpdate and forces (18 min)
-- [[Serialization|Serialization]] – Inspector fields (12 min)
+- [[Coroutines]] – Time-based operations (20 min)
+- [[Physics]] – FixedUpdate and forces (18 min)
+- [[Serialization]] – Inspector fields (12 min)
 - [[Heap Allocation Viewer|Heap-Allocation-Viewer]] – Catch GC spikes (15 min)
 - **Practice:** 2D platformer or top-down shooter
 
@@ -165,10 +165,10 @@ Master architecture and optimization:
 
 - [[Event Systems|Event-Systems]] – ScriptableObject events vs
   DxMessaging (30 min)
-- [[ScriptableObjects|ScriptableObjects]] – Data-driven design (25 min)
+- [[ScriptableObjects]] – Data-driven design (25 min)
 - [[Object Pooling|Object-Pooling]] – Eliminate spawn lag (18 min)
 - [[Assembly Definitions|Assembly-Definitions]] – Slash compile times
-- [[Animancer|Animancer]] or [[Odin|Odin-Inspector]] – Based on needs
+- [[Animancer]] or [[Odin|Odin-Inspector]] – Based on needs
 - **Practice:** Complete game with performance requirements
 
 ---
